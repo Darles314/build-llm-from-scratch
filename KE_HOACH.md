@@ -669,3 +669,39 @@ chi phí O(L²) chưa kịp thắng chi phí truyền dữ liệu; cùng ô đó
 | 4 Long-context | ✅ đủ + vượt gate |
 | 5 Quant | ⚠️ thiếu ΔPPL **WikiText-2** và **NIAH sau lượng hóa** → đã viết code, cần chạy lại |
 | 6 Error analysis | ✅ có `python -m src.cli cases` → 13 ca có nhãn (lặp-ảo giác, rope, BPE cắt số) |
+
+---
+
+### 10.16 Bảng 3 hoàn chỉnh (4 biến thể MoE, 28/11 ~21:30) + 2 lỗi in ra từ log
+
+Số trích tự động bằng `tools/make_report_tables.py` → `results/bang3_moe_ablation.md`.
+Val PPL lấy từ dòng `EVAL step 9000` của từng `run.log` (**cùng giao thức cho cả 5 hàng**).
+
+| biến thể | params tổng | params active | compute-ratio | val PPL @9000 | tok/s | VRAM train | router entropy | load/expert |
+|---|---|---|---|---|---|---|---|---|
+| dense (nền) | 38,418,432 | 38,418,432 | 1.000 | **3.73** | 27,800 | 1,685 MiB | — | — |
+| **MoE4 dense-init (chính)** | 112,760,832 | 63,215,616 | 1.724 | **3.05** | 26,983 | 3,418 MiB | 1.3169 | [.50 .51 .49 .51] |
+| MoE4 random-init | 112,760,832 | 63,215,616 | 1.724 | **3.19** | 26,787 | 3,415 MiB | 1.2084 | [.50 .49 .50 .50] |
+| MoE4 aux=0 | 112,760,832 | 63,215,616 | 1.724 | **3.05** | 26,438 | 3,413 MiB | **1.0525** | **[.35 .51 .65 .49]** |
+| MoE4 moe_mode=dense | 112,760,832 | **112,760,832** | **3.172** | **3.05** | **23,564** | **4,055 MiB** | 1.3490 | [.25 .25 .25 .25] |
+
+**Kết luận bảng 3 (đủ 3 cách định giá để chống phản biện):**
+- Cùng **số bước** (9,000): MoE-dense-init 3.05 vs dense 3.73 = **−18.2%** (vượt xa ngưỡng ≥5% của §4).
+- Cùng **giờ GPU**: MoE chạy 9,400 step ≈ 1.58 h; dense chạy tới 18,750 step ≈ 1.48 h nhưng
+  chỉ xuống **3.20** ⇒ MoE vẫn thắng **bằng ít giờ GPU hơn**.
+- Cùng **params active**: dense 38.4M (3.73) vs MoE active 63.2M (3.05) ⇒ MoE hơn nhưng phải
+  trả bằng 1.64× active params và 1.724× compute/token — **KHÔNG được nói MoE thắng cùng compute**.
+- `moe_mode=dense` (bật cả 4 expert): **cùng PPL 3.05** nhưng **−13% tok/s** và **+18% VRAM**
+  ⇒ routing sparse top-2 giữ được gần như nguyên chất lượng ở ~54% lượng FFN compute.
+- `aux=0`: PPL không đổi (3.05) nhưng router **lệch rõ**: entropy 1.3169 → 1.0525, load
+  [.50 .51 .49 .51] → [.35 .51 .65 .49]. ⇒ ở quy mô này aux loss **không** cải thiện PPL,
+  nó giữ cân bằng định tuyến (tác dụng chỉ lộ ra ở quy mô lớn hơn) — phải báo cáo đúng như vậy.
+- `random-init`: 3.19 (tệ hơn dense-init 4.6%) ⇒ **dense-init là kỹ thuật có thật**, không phải mĩm.
+
+**Hai lỗi in ra từ log — đã sửa + test:**
+1. `ModelConfig.n_params_active()`/`compute_ratio_vs_dense()` **bỏ qua `moe_mode`** ⇒ biến thể
+   `moe_mode=dense` in ra active 63.2M / ratio 1.724 **hệt bản sparse**, trong khi thực tế chạy
+   cả 4 expert (đúng: 112,760,832 / 3.172). Cột này là cột bắt buộc theo AGENTS §5 nên sai là
+   sai nghiêm trọng. Test mới `test_moe_mode_dense_tinh_dung_active_va_compute`.
+2. Dòng `[job X] xong: steps=...` in ra **số step của riêng lần chạy lại sau resume** ⇒
+   `base512` trông như chỉ chạy 1,250 step dù thực tế 18,750 step. Nay in `step_toàn_cục=`.

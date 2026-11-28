@@ -697,7 +697,7 @@ def main(argv: list[str] | None = None) -> int:
                    help="so NIAH fp16 vs lượng hóa trên CÙNG probe (cần GPU + --ckpt)")
     c.add_argument("--ckpt", default="out/longctx-linear/best.pt")
     c.add_argument("--quant-mode", default="int8_dynamic")
-    c.add_argument("--dtype", default="fp16", choices=["fp16", "bf16", "fp32"])
+    c.add_argument("--dtype", default="float16", choices=list(_DTYPES))
     c.add_argument("--niah-pool-tokens", type=int, default=200_000)
     c.add_argument("--quant-niah-per-cell", type=int, default=3)
 
