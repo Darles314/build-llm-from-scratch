@@ -1,0 +1,379 @@
+===== [run_job] moe4-rand bắt đầu 2026-11-28 18:07:44 config=configs/moe4.yaml =====
+[run_job] tiến độ thật của python nằm trong out/moe4-rand/run.log — tail file đó để xem từng step.
+===== [run_job] attempt 1/50 từ step=-1  2026-11-28 18:07:46 =====
+[preflight] VRAM free=15308 MiB · MemAvailable=28975 MiB · swap_used=28% 
+===== [run_job] moe4-rand bắt đầu 2026-11-28 18:07:47 config=configs/moe4.yaml =====
+[run_job] tiến độ thật của python nằm trong out/moe4-rand/run.log — tail file đó để xem từng step.
+[device] VRAM còn trống 15,174 / 15,841 MiB
+[job moe4-rand] model: total=112,760,832 active=63,215,616 compute_ratio=1.724 kv=12288 B/tok
+[job moe4-rand] device=cuda block=512 tokens/step=16,384 max_steps=9,400 lr=0.00015 warmup=800
+[job moe4-rand] init_from=out/base512/best.pt moe_init=random
+===== [run_job] moe4-rand bắt đầu 2026-11-28 18:07:48 config=configs/moe4.yaml =====
+[run_job] tiến độ thật của python nằm trong out/moe4-rand/run.log — tail file đó để xem từng step.
+===== [run_job] attempt 1/50 từ step=-1  2026-11-28 18:07:48 =====
+[preflight] VRAM free=15175 MiB · MemAvailable=27974 MiB · swap_used=28% 
+[job moe4-rand] dense_copy: đã phá đối xứng router ở 0 layer (nhiễu std=0.02, seed 1337)
+===== [run_job] attempt 1/50 từ step=-1  2026-11-28 18:07:49 =====
+[preflight] VRAM free=14701 MiB · MemAvailable=27126 MiB · swap_used=28% 
+[device] VRAM còn trống 14,567 / 15,841 MiB
+[job moe4-rand] model: total=112,760,832 active=63,215,616 compute_ratio=1.724 kv=12288 B/tok
+[job moe4-rand] device=cuda block=512 tokens/step=16,384 max_steps=9,400 lr=0.00015 warmup=800
+[job moe4-rand] init_from=out/base512/best.pt moe_init=random
+[device] VRAM còn trống 14,334 / 15,841 MiB
+[job moe4-rand] model: total=112,760,832 active=63,215,616 compute_ratio=1.724 kv=12288 B/tok
+[job moe4-rand] device=cuda block=512 tokens/step=16,384 max_steps=9,400 lr=0.00015 warmup=800
+[job moe4-rand] init_from=out/base512/best.pt moe_init=random
+[job moe4-rand] dense_copy: đã phá đối xứng router ở 0 layer (nhiễu std=0.02, seed 1337)
+[job moe4-rand] params thật = 112,760,832
+[moe4-rand] step      0 ce=8.8762 aux=0.32611 avg=8.8762 lr=1.90e-07 tok/s=9230 (9.2k) s/step=1.775 ent=1.29
+[job moe4-rand] dense_copy: đã phá đối xứng router ở 0 layer (nhiễu std=0.02, seed 1337)
+[job moe4-rand] params thật = 112,760,832
+[moe4-rand] step      0 ce=8.8762 aux=0.32611 avg=8.8762 lr=1.90e-07 tok/s=7414 (7.4k) s/step=2.210 ent=1.29
+[job moe4-rand] params thật = 112,760,832
+[moe4-rand] step      0 ce=8.8762 aux=0.32611 avg=8.8762 lr=1.90e-07 tok/s=6041 (6.0k) s/step=2.712 ent=1.29
+===== [run_job] moe4-rand bắt đầu 2026-11-28 18:08:42 config=configs/moe4.yaml =====
+[run_job] tiến độ thật của python nằm trong out/moe4-rand/run.log — tail file đó để xem từng step.
+===== [run_job] attempt 1/50 từ step=-1  2026-11-28 18:08:42 =====
+[preflight] VRAM free=15411 MiB · MemAvailable=29284 MiB · swap_used=16% 
+[device] VRAM còn trống 15,275 / 15,841 MiB
+[job moe4-rand] model: total=112,760,832 active=63,215,616 compute_ratio=1.724 kv=12288 B/tok
+[job moe4-rand] device=cuda block=512 tokens/step=16,384 max_steps=9,400 lr=0.00015 warmup=800
+[job moe4-rand] init_from=out/base512/best.pt moe_init=random
+[job moe4-rand] dense_copy: đã phá đối xứng router ở 0 layer (nhiễu std=0.02, seed 1337)
+[job moe4-rand] params thật = 112,760,832
+[moe4-rand] step      0 ce=8.8762 aux=0.32611 avg=8.8762 lr=1.90e-07 tok/s=17048 (17.0k) s/step=0.961 ent=1.29
+===== [run_job] attempt 1 exit=137 step -1 -> -1  2026-11-28 18:08:47 =====
+[run_job] exit=137 → NHẬN SIGKILL: gần như chắc chắn OOM-killer (hết RAM) hoặc bị ai kill -9.
+            Xem: dmesg | grep -i oom ; free -h ; ps -eo pid,rss,cmd --sort=-rss | head
+[run_job] moe4-rand KHÔNG TIẾN BỘ (exit=137) — DỪNG để soi log, tránh lặp vô hạn:
+[job moe4-rand] device=cuda block=512 tokens/step=16,384 max_steps=9,400 lr=0.00015 warmup=800
+[job moe4-rand] init_from=out/base512/best.pt moe_init=random
+[job moe4-rand] dense_copy: đã phá đối xứng router ở 0 layer (nhiễu std=0.02, seed 1337)
+[job moe4-rand] params thật = 112,760,832
+[moe4-rand] step      0 ce=8.8762 aux=0.32611 avg=8.8762 lr=1.90e-07 tok/s=9230 (9.2k) s/step=1.775 ent=1.29
+[job moe4-rand] dense_copy: đã phá đối xứng router ở 0 layer (nhiễu std=0.02, seed 1337)
+[job moe4-rand] params thật = 112,760,832
+[moe4-rand] step      0 ce=8.8762 aux=0.32611 avg=8.8762 lr=1.90e-07 tok/s=7414 (7.4k) s/step=2.210 ent=1.29
+[job moe4-rand] params thật = 112,760,832
+[moe4-rand] step      0 ce=8.8762 aux=0.32611 avg=8.8762 lr=1.90e-07 tok/s=6041 (6.0k) s/step=2.712 ent=1.29
+===== [run_job] moe4-rand bắt đầu 2026-11-28 18:08:42 config=configs/moe4.yaml =====
+[run_job] tiến độ thật của python nằm trong out/moe4-rand/run.log — tail file đó để xem từng step.
+===== [run_job] attempt 1/50 từ step=-1  2026-11-28 18:08:42 =====
+[preflight] VRAM free=15411 MiB · MemAvailable=29284 MiB · swap_used=16% 
+[device] VRAM còn trống 15,275 / 15,841 MiB
+[job moe4-rand] model: total=112,760,832 active=63,215,616 compute_ratio=1.724 kv=12288 B/tok
+[job moe4-rand] device=cuda block=512 tokens/step=16,384 max_steps=9,400 lr=0.00015 warmup=800
+[job moe4-rand] init_from=out/base512/best.pt moe_init=random
+[job moe4-rand] dense_copy: đã phá đối xứng router ở 0 layer (nhiễu std=0.02, seed 1337)
+[job moe4-rand] params thật = 112,760,832
+[moe4-rand] step      0 ce=8.8762 aux=0.32611 avg=8.8762 lr=1.90e-07 tok/s=17048 (17.0k) s/step=0.961 ent=1.29
+===== [run_job] attempt 1 exit=137 step -1 -> -1  2026-11-28 18:08:47 =====
+[run_job] exit=137 → NHẬN SIGKILL: gần như chắc chắn OOM-killer (hết RAM) hoặc bị ai kill -9.
+            Xem: dmesg | grep -i oom ; free -h ; ps -eo pid,rss,cmd --sort=-rss | head
+[run_job] moe4-rand KHÔNG TIẾN BỘ (exit=137) — DỪNG để soi log, tránh lặp vô hạn:
+===== [run_job] attempt 1 exit=137 step -1 -> -1  2026-11-28 18:08:49 =====
+[run_job] exit=137 → NHẬN SIGKILL: gần như chắc chắn OOM-killer (hết RAM) hoặc bị ai kill -9.
+            Xem: dmesg | grep -i oom ; free -h ; ps -eo pid,rss,cmd --sort=-rss | head
+[run_job] moe4-rand KHÔNG TIẾN BỘ (exit=137) — DỪNG để soi log, tránh lặp vô hạn:
+[moe4-rand] step      0 ce=8.8762 aux=0.32611 avg=8.8762 lr=1.90e-07 tok/s=9230 (9.2k) s/step=1.775 ent=1.29
+[job moe4-rand] dense_copy: đã phá đối xứng router ở 0 layer (nhiễu std=0.02, seed 1337)
+[job moe4-rand] params thật = 112,760,832
+[moe4-rand] step      0 ce=8.8762 aux=0.32611 avg=8.8762 lr=1.90e-07 tok/s=7414 (7.4k) s/step=2.210 ent=1.29
+[job moe4-rand] params thật = 112,760,832
+[moe4-rand] step      0 ce=8.8762 aux=0.32611 avg=8.8762 lr=1.90e-07 tok/s=6041 (6.0k) s/step=2.712 ent=1.29
+===== [run_job] moe4-rand bắt đầu 2026-11-28 18:08:42 config=configs/moe4.yaml =====
+[run_job] tiến độ thật của python nằm trong out/moe4-rand/run.log — tail file đó để xem từng step.
+===== [run_job] attempt 1/50 từ step=-1  2026-11-28 18:08:42 =====
+[preflight] VRAM free=15411 MiB · MemAvailable=29284 MiB · swap_used=16% 
+[device] VRAM còn trống 15,275 / 15,841 MiB
+[job moe4-rand] model: total=112,760,832 active=63,215,616 compute_ratio=1.724 kv=12288 B/tok
+[job moe4-rand] device=cuda block=512 tokens/step=16,384 max_steps=9,400 lr=0.00015 warmup=800
+[job moe4-rand] init_from=out/base512/best.pt moe_init=random
+[job moe4-rand] dense_copy: đã phá đối xứng router ở 0 layer (nhiễu std=0.02, seed 1337)
+[job moe4-rand] params thật = 112,760,832
+[moe4-rand] step      0 ce=8.8762 aux=0.32611 avg=8.8762 lr=1.90e-07 tok/s=17048 (17.0k) s/step=0.961 ent=1.29
+===== [run_job] attempt 1 exit=137 step -1 -> -1  2026-11-28 18:08:47 =====
+[run_job] exit=137 → NHẬN SIGKILL: gần như chắc chắn OOM-killer (hết RAM) hoặc bị ai kill -9.
+            Xem: dmesg | grep -i oom ; free -h ; ps -eo pid,rss,cmd --sort=-rss | head
+[run_job] moe4-rand KHÔNG TIẾN BỘ (exit=137) — DỪNG để soi log, tránh lặp vô hạn:
+===== [run_job] attempt 1 exit=137 step -1 -> -1  2026-11-28 18:08:49 =====
+[run_job] exit=137 → NHẬN SIGKILL: gần như chắc chắn OOM-killer (hết RAM) hoặc bị ai kill -9.
+            Xem: dmesg | grep -i oom ; free -h ; ps -eo pid,rss,cmd --sort=-rss | head
+[run_job] moe4-rand KHÔNG TIẾN BỘ (exit=137) — DỪNG để soi log, tránh lặp vô hạn:
+===== [run_job] attempt 1 exit=137 step -1 -> -1  2026-11-28 18:08:50 =====
+[run_job] exit=137 → NHẬN SIGKILL: gần như chắc chắn OOM-killer (hết RAM) hoặc bị ai kill -9.
+            Xem: dmesg | grep -i oom ; free -h ; ps -eo pid,rss,cmd --sort=-rss | head
+[run_job] moe4-rand KHÔNG TIẾN BỘ (exit=137) — DỪNG để soi log, tránh lặp vô hạn:
+[job moe4-rand] params thật = 112,760,832
+[moe4-rand] step      0 ce=8.8762 aux=0.32611 avg=8.8762 lr=1.90e-07 tok/s=6041 (6.0k) s/step=2.712 ent=1.29
+===== [run_job] moe4-rand bắt đầu 2026-11-28 18:08:42 config=configs/moe4.yaml =====
+[run_job] tiến độ thật của python nằm trong out/moe4-rand/run.log — tail file đó để xem từng step.
+===== [run_job] attempt 1/50 từ step=-1  2026-11-28 18:08:42 =====
+[preflight] VRAM free=15411 MiB · MemAvailable=29284 MiB · swap_used=16% 
+[device] VRAM còn trống 15,275 / 15,841 MiB
+[job moe4-rand] model: total=112,760,832 active=63,215,616 compute_ratio=1.724 kv=12288 B/tok
+[job moe4-rand] device=cuda block=512 tokens/step=16,384 max_steps=9,400 lr=0.00015 warmup=800
+[job moe4-rand] init_from=out/base512/best.pt moe_init=random
+[job moe4-rand] dense_copy: đã phá đối xứng router ở 0 layer (nhiễu std=0.02, seed 1337)
+[job moe4-rand] params thật = 112,760,832
+[moe4-rand] step      0 ce=8.8762 aux=0.32611 avg=8.8762 lr=1.90e-07 tok/s=17048 (17.0k) s/step=0.961 ent=1.29
+===== [run_job] attempt 1 exit=137 step -1 -> -1  2026-11-28 18:08:47 =====
+[run_job] exit=137 → NHẬN SIGKILL: gần như chắc chắn OOM-killer (hết RAM) hoặc bị ai kill -9.
+            Xem: dmesg | grep -i oom ; free -h ; ps -eo pid,rss,cmd --sort=-rss | head
+[run_job] moe4-rand KHÔNG TIẾN BỘ (exit=137) — DỪNG để soi log, tránh lặp vô hạn:
+===== [run_job] attempt 1 exit=137 step -1 -> -1  2026-11-28 18:08:49 =====
+[run_job] exit=137 → NHẬN SIGKILL: gần như chắc chắn OOM-killer (hết RAM) hoặc bị ai kill -9.
+            Xem: dmesg | grep -i oom ; free -h ; ps -eo pid,rss,cmd --sort=-rss | head
+[run_job] moe4-rand KHÔNG TIẾN BỘ (exit=137) — DỪNG để soi log, tránh lặp vô hạn:
+===== [run_job] attempt 1 exit=137 step -1 -> -1  2026-11-28 18:08:50 =====
+[run_job] exit=137 → NHẬN SIGKILL: gần như chắc chắn OOM-killer (hết RAM) hoặc bị ai kill -9.
+            Xem: dmesg | grep -i oom ; free -h ; ps -eo pid,rss,cmd --sort=-rss | head
+[run_job] moe4-rand KHÔNG TIẾN BỘ (exit=137) — DỪNG để soi log, tránh lặp vô hạn:
+[moe4-rand] step     50 ce=4.5826 aux=0.30907 avg=5.5354 lr=9.56e-06 tok/s=25213 (25.2k) s/step=0.650 ent=1.3279
+[moe4-rand] step    100 ce=3.2424 aux=0.26865 avg=4.7266 lr=1.89e-05 tok/s=25823 (25.8k) s/step=0.634 ent=1.361
+[moe4-rand] step    150 ce=2.7114 aux=0.25730 avg=4.1444 lr=2.83e-05 tok/s=26038 (26.0k) s/step=0.629 ent=1.3575
+[moe4-rand] step    200 ce=2.4913 aux=0.25440 avg=3.7552 lr=3.77e-05 tok/s=26167 (26.2k) s/step=0.626 ent=1.3492
+[moe4-rand] step    250 ce=2.2904 aux=0.25051 avg=3.4700 lr=4.71e-05 tok/s=26241 (26.2k) s/step=0.624 ent=1.3422
+[moe4-rand] step    300 ce=1.8321 aux=0.24956 avg=3.2590 lr=5.64e-05 tok/s=26282 (26.3k) s/step=0.623 ent=1.3304
+[moe4-rand] step    350 ce=2.1411 aux=0.24667 avg=3.0836 lr=6.58e-05 tok/s=26322 (26.3k) s/step=0.622 ent=1.3219
+[moe4-rand] step    400 ce=2.1540 aux=0.24676 avg=2.9445 lr=7.52e-05 tok/s=26341 (26.3k) s/step=0.622 ent=1.3094
+[moe4-rand] step    450 ce=1.9012 aux=0.24726 avg=2.8279 lr=8.46e-05 tok/s=26385 (26.4k) s/step=0.621 ent=1.3024
+[moe4-rand]   EVAL step 500 val_ce=1.8020 ppl=6.06
+[moe4-rand] step    500 ce=1.6290 aux=0.24618 avg=2.7287 lr=9.39e-05 tok/s=26204 (26.2k) s/step=0.625 ent=1.2926
+[moe4-rand] step    550 ce=2.0249 aux=0.24467 avg=2.6471 lr=1.03e-04 tok/s=26247 (26.2k) s/step=0.624 ent=1.2863
+[moe4-rand] step    600 ce=1.7779 aux=0.24623 avg=2.5763 lr=1.13e-04 tok/s=26132 (26.1k) s/step=0.627 ent=1.2825
+[moe4-rand] step    650 ce=1.4871 aux=0.24554 avg=2.5151 lr=1.22e-04 tok/s=26048 (26.0k) s/step=0.629 ent=1.2799
+[moe4-rand] step    700 ce=1.6158 aux=0.24560 avg=2.4592 lr=1.31e-04 tok/s=26023 (26.0k) s/step=0.630 ent=1.2701
+[moe4-rand] step    750 ce=1.7591 aux=0.24554 avg=2.4080 lr=1.41e-04 tok/s=26042 (26.0k) s/step=0.629 ent=1.2685
+[moe4-rand] step    800 ce=1.5307 aux=0.24510 avg=2.3645 lr=1.50e-04 tok/s=25972 (26.0k) s/step=0.631 ent=1.2714
+[moe4-rand] step    850 ce=1.5936 aux=0.24451 avg=2.3246 lr=1.50e-04 tok/s=25986 (26.0k) s/step=0.630 ent=1.2644
+===== [run_job] moe4-rand bắt đầu 2026-11-28 18:19:41 config=configs/moe4.yaml =====
+[run_job] tiến độ thật của python nằm trong out/moe4-rand/run.log — tail file đó để xem từng step.
+===== [run_job] attempt 1/50 từ step=-1  2026-11-28 18:19:44 =====
+[preflight] VRAM free=15406 MiB · MemAvailable=28119 MiB · swap_used=0% 
+[device] VRAM còn trống 15,269 / 15,841 MiB
+[job moe4-rand] model: total=112,760,832 active=63,215,616 compute_ratio=1.724 kv=12288 B/tok
+[job moe4-rand] device=cuda block=512 tokens/step=16,384 max_steps=9,400 lr=0.00015 warmup=800
+[job moe4-rand] init_from=out/base512/best.pt moe_init=random
+[job moe4-rand] dense_copy: đã phá đối xứng router ở 0 layer (nhiễu std=0.02, seed 1337)
+[job moe4-rand] params thật = 112,760,832
+[moe4-rand] step      0 ce=8.8762 aux=0.32611 avg=8.8762 lr=1.90e-07 tok/s=15432 (15.4k) s/step=1.062 ent=1.29
+[moe4-rand] step     50 ce=4.5826 aux=0.30907 avg=5.5355 lr=9.56e-06 tok/s=25609 (25.6k) s/step=0.640 ent=1.3279
+[moe4-rand] step    100 ce=3.2441 aux=0.26855 avg=4.7269 lr=1.89e-05 tok/s=26017 (26.0k) s/step=0.630 ent=1.3611
+[moe4-rand] step    150 ce=2.7114 aux=0.25733 avg=4.1449 lr=2.83e-05 tok/s=26240 (26.2k) s/step=0.624 ent=1.3574
+[moe4-rand] step    200 ce=2.4927 aux=0.25446 avg=3.7557 lr=3.77e-05 tok/s=26354 (26.4k) s/step=0.622 ent=1.3492
+[moe4-rand] step    250 ce=2.2910 aux=0.25056 avg=3.4705 lr=4.71e-05 tok/s=26438 (26.4k) s/step=0.620 ent=1.3421
+[moe4-rand] step    300 ce=1.8319 aux=0.24956 avg=3.2594 lr=5.64e-05 tok/s=26487 (26.5k) s/step=0.619 ent=1.3302
+[moe4-rand] step    350 ce=2.1396 aux=0.24660 avg=3.0839 lr=6.58e-05 tok/s=26529 (26.5k) s/step=0.618 ent=1.3217
+[moe4-rand] step    400 ce=2.1549 aux=0.24661 avg=2.9449 lr=7.52e-05 tok/s=26563 (26.6k) s/step=0.617 ent=1.3096
+[moe4-rand] step    450 ce=1.9009 aux=0.24734 avg=2.8281 lr=8.46e-05 tok/s=26592 (26.6k) s/step=0.616 ent=1.3022
+[moe4-rand]   EVAL step 500 val_ce=1.8013 ppl=6.06
+[moe4-rand] step    500 ce=1.6318 aux=0.24627 avg=2.7289 lr=9.39e-05 tok/s=26385 (26.4k) s/step=0.621 ent=1.2926
+[moe4-rand] step    550 ce=2.0226 aux=0.24489 avg=2.6471 lr=1.03e-04 tok/s=26429 (26.4k) s/step=0.620 ent=1.2867
+[moe4-rand] step    600 ce=1.7787 aux=0.24589 avg=2.5763 lr=1.13e-04 tok/s=26458 (26.5k) s/step=0.619 ent=1.2822
+[moe4-rand] step    650 ce=1.4874 aux=0.24529 avg=2.5151 lr=1.22e-04 tok/s=26486 (26.5k) s/step=0.619 ent=1.2807
+[moe4-rand] step    700 ce=1.6174 aux=0.24554 avg=2.4593 lr=1.31e-04 tok/s=26508 (26.5k) s/step=0.618 ent=1.2698
+[moe4-rand] step    750 ce=1.7599 aux=0.24532 avg=2.4080 lr=1.41e-04 tok/s=26537 (26.5k) s/step=0.617 ent=1.2696
+[moe4-rand] step    800 ce=1.5291 aux=0.24517 avg=2.3647 lr=1.50e-04 tok/s=26556 (26.6k) s/step=0.617 ent=1.2724
+[moe4-rand] step    850 ce=1.5911 aux=0.24391 avg=2.3248 lr=1.50e-04 tok/s=26582 (26.6k) s/step=0.616 ent=1.2642
+[moe4-rand] step    900 ce=1.3898 aux=0.24425 avg=2.2853 lr=1.50e-04 tok/s=26601 (26.6k) s/step=0.616 ent=1.2661
+[moe4-rand] step    950 ce=1.6509 aux=0.24561 avg=2.2482 lr=1.50e-04 tok/s=26623 (26.6k) s/step=0.615 ent=1.2632
+[moe4-rand]   EVAL step 1000 val_ce=1.5643 ppl=4.78
+[moe4-rand]   saved out/moe4-rand/latest.pt
+[moe4-rand] step   1000 ce=1.4741 aux=0.24503 avg=2.2135 lr=1.50e-04 tok/s=26505 (26.5k) s/step=0.618 ent=1.2601
+[moe4-rand] step   1050 ce=1.4956 aux=0.24342 avg=2.1825 lr=1.50e-04 tok/s=26529 (26.5k) s/step=0.618 ent=1.2611
+[moe4-rand] step   1100 ce=1.4702 aux=0.24273 avg=2.1559 lr=1.50e-04 tok/s=26548 (26.5k) s/step=0.617 ent=1.2598
+[moe4-rand] step   1150 ce=1.5416 aux=0.24389 avg=2.1290 lr=1.49e-04 tok/s=26572 (26.6k) s/step=0.617 ent=1.257
+[moe4-rand] step   1200 ce=1.5583 aux=0.24312 avg=2.1042 lr=1.49e-04 tok/s=26588 (26.6k) s/step=0.616 ent=1.2589
+[moe4-rand] step   1250 ce=1.4559 aux=0.24310 avg=2.0813 lr=1.49e-04 tok/s=26608 (26.6k) s/step=0.616 ent=1.2534
+[moe4-rand] step   1300 ce=1.4974 aux=0.24352 avg=2.0585 lr=1.49e-04 tok/s=26621 (26.6k) s/step=0.615 ent=1.2542
+[moe4-rand] step   1350 ce=1.5407 aux=0.24335 avg=2.0376 lr=1.49e-04 tok/s=26636 (26.6k) s/step=0.615 ent=1.2577
+[moe4-rand] step   1400 ce=1.4507 aux=0.24306 avg=2.0184 lr=1.48e-04 tok/s=26649 (26.6k) s/step=0.615 ent=1.2565
+[moe4-rand] step   1450 ce=1.5040 aux=0.24293 avg=1.9997 lr=1.48e-04 tok/s=26664 (26.7k) s/step=0.614 ent=1.2562
+[moe4-rand]   EVAL step 1500 val_ce=1.4628 ppl=4.32
+[moe4-rand] step   1500 ce=1.2327 aux=0.24257 avg=1.9842 lr=1.48e-04 tok/s=26597 (26.6k) s/step=0.616 ent=1.2545
+[moe4-rand] step   1550 ce=1.3770 aux=0.24239 avg=1.9675 lr=1.47e-04 tok/s=26613 (26.6k) s/step=0.616 ent=1.2515
+[moe4-rand] step   1600 ce=1.3575 aux=0.24195 avg=1.9516 lr=1.47e-04 tok/s=26625 (26.6k) s/step=0.615 ent=1.2566
+[moe4-rand] step   1650 ce=1.5081 aux=0.24266 avg=1.9368 lr=1.47e-04 tok/s=26640 (26.6k) s/step=0.615 ent=1.2466
+[moe4-rand] step   1700 ce=1.5209 aux=0.24203 avg=1.9222 lr=1.46e-04 tok/s=26652 (26.7k) s/step=0.615 ent=1.2469
+[moe4-rand] step   1750 ce=1.4087 aux=0.24289 avg=1.9096 lr=1.46e-04 tok/s=26665 (26.7k) s/step=0.614 ent=1.2473
+[moe4-rand] step   1800 ce=1.4299 aux=0.24278 avg=1.8963 lr=1.46e-04 tok/s=26676 (26.7k) s/step=0.614 ent=1.2479
+[moe4-rand] step   1850 ce=1.3170 aux=0.24286 avg=1.8842 lr=1.45e-04 tok/s=26686 (26.7k) s/step=0.614 ent=1.2496
+[moe4-rand] step   1900 ce=1.2648 aux=0.24191 avg=1.8723 lr=1.45e-04 tok/s=26693 (26.7k) s/step=0.614 ent=1.2473
+[moe4-rand] step   1950 ce=1.1981 aux=0.24247 avg=1.8615 lr=1.44e-04 tok/s=26702 (26.7k) s/step=0.614 ent=1.2481
+[moe4-rand]   EVAL step 2000 val_ce=1.4082 ppl=4.09
+[moe4-rand]   saved out/moe4-rand/latest.pt
+[moe4-rand] step   2000 ce=1.4655 aux=0.24207 avg=1.8497 lr=1.44e-04 tok/s=26634 (26.6k) s/step=0.615 ent=1.2477
+[moe4-rand] step   2050 ce=1.1871 aux=0.24226 avg=1.8385 lr=1.43e-04 tok/s=26643 (26.6k) s/step=0.615 ent=1.2461
+[moe4-rand] step   2100 ce=1.4459 aux=0.24229 avg=1.8278 lr=1.43e-04 tok/s=26651 (26.7k) s/step=0.615 ent=1.2475
+[moe4-rand] step   2150 ce=1.4097 aux=0.24247 avg=1.8184 lr=1.42e-04 tok/s=26661 (26.7k) s/step=0.615 ent=1.239
+[moe4-rand] step   2200 ce=2.4121 aux=0.24479 avg=1.8109 lr=1.41e-04 tok/s=26668 (26.7k) s/step=0.614 ent=1.2394
+[moe4-rand] step   2250 ce=1.3375 aux=0.24224 avg=1.8023 lr=1.41e-04 tok/s=26678 (26.7k) s/step=0.614 ent=1.2414
+[moe4-rand] step   2300 ce=1.4301 aux=0.24229 avg=1.7932 lr=1.40e-04 tok/s=26686 (26.7k) s/step=0.614 ent=1.2397
+[moe4-rand] step   2350 ce=1.1989 aux=0.24216 avg=1.7850 lr=1.39e-04 tok/s=26694 (26.7k) s/step=0.614 ent=1.2393
+[moe4-rand] step   2400 ce=1.3147 aux=0.24178 avg=1.7780 lr=1.39e-04 tok/s=26702 (26.7k) s/step=0.614 ent=1.2425
+[moe4-rand] step   2450 ce=1.4075 aux=0.24203 avg=1.7697 lr=1.38e-04 tok/s=26711 (26.7k) s/step=0.613 ent=1.2354
+[moe4-rand]   EVAL step 2500 val_ce=1.3716 ppl=3.94
+[moe4-rand] step   2500 ce=1.1422 aux=0.24203 avg=1.7619 lr=1.37e-04 tok/s=26674 (26.7k) s/step=0.614 ent=1.2431
+[moe4-rand] step   2550 ce=1.3564 aux=0.24184 avg=1.7545 lr=1.37e-04 tok/s=26685 (26.7k) s/step=0.614 ent=1.2397
+[moe4-rand] step   2600 ce=1.3572 aux=0.24182 avg=1.7473 lr=1.36e-04 tok/s=26692 (26.7k) s/step=0.614 ent=1.2361
+[moe4-rand] step   2650 ce=1.3611 aux=0.24254 avg=1.7404 lr=1.35e-04 tok/s=26701 (26.7k) s/step=0.614 ent=1.2351
+[moe4-rand] step   2700 ce=1.2943 aux=0.24199 avg=1.7335 lr=1.34e-04 tok/s=26709 (26.7k) s/step=0.613 ent=1.2342
+[moe4-rand] step   2750 ce=1.2372 aux=0.24156 avg=1.7268 lr=1.34e-04 tok/s=26715 (26.7k) s/step=0.613 ent=1.2392
+[moe4-rand] step   2800 ce=1.4236 aux=0.24206 avg=1.7199 lr=1.33e-04 tok/s=26720 (26.7k) s/step=0.613 ent=1.2337
+[moe4-rand] step   2850 ce=1.3259 aux=0.24180 avg=1.7137 lr=1.32e-04 tok/s=26728 (26.7k) s/step=0.613 ent=1.2365
+[moe4-rand] step   2900 ce=1.2784 aux=0.24207 avg=1.7076 lr=1.31e-04 tok/s=26729 (26.7k) s/step=0.613 ent=1.2367
+[moe4-rand] step   2950 ce=1.3665 aux=0.24193 avg=1.7014 lr=1.30e-04 tok/s=26736 (26.7k) s/step=0.613 ent=1.2366
+[moe4-rand]   EVAL step 3000 val_ce=1.3414 ppl=3.82
+[moe4-rand]   saved out/moe4-rand/latest.pt
+[moe4-rand] step   3000 ce=1.3888 aux=0.24199 avg=1.6958 lr=1.29e-04 tok/s=26691 (26.7k) s/step=0.614 ent=1.2349
+[moe4-rand] step   3050 ce=1.2741 aux=0.24206 avg=1.6910 lr=1.28e-04 tok/s=26700 (26.7k) s/step=0.614 ent=1.2411
+[moe4-rand] step   3100 ce=1.2308 aux=0.24143 avg=1.6859 lr=1.28e-04 tok/s=26707 (26.7k) s/step=0.613 ent=1.2375
+[moe4-rand] step   3150 ce=1.4538 aux=0.24215 avg=1.6812 lr=1.27e-04 tok/s=26715 (26.7k) s/step=0.613 ent=1.2332
+[moe4-rand] step   3200 ce=1.5614 aux=0.24188 avg=1.6766 lr=1.26e-04 tok/s=26721 (26.7k) s/step=0.613 ent=1.2299
+[moe4-rand] step   3250 ce=1.1505 aux=0.24157 avg=1.6713 lr=1.25e-04 tok/s=26728 (26.7k) s/step=0.613 ent=1.2376
+[moe4-rand] step   3300 ce=1.3615 aux=0.24181 avg=1.6663 lr=1.24e-04 tok/s=26734 (26.7k) s/step=0.613 ent=1.234
+[moe4-rand] step   3350 ce=1.4512 aux=0.24207 avg=1.6620 lr=1.23e-04 tok/s=26741 (26.7k) s/step=0.613 ent=1.2312
+[moe4-rand] step   3400 ce=1.3640 aux=0.24219 avg=1.6566 lr=1.22e-04 tok/s=26747 (26.7k) s/step=0.613 ent=1.2292
+[moe4-rand] step   3450 ce=1.1181 aux=0.24170 avg=1.6516 lr=1.21e-04 tok/s=26753 (26.8k) s/step=0.612 ent=1.2356
+[moe4-rand]   EVAL step 3500 val_ce=1.3114 ppl=3.71
+[moe4-rand] step   3500 ce=1.3282 aux=0.24191 avg=1.6471 lr=1.20e-04 tok/s=26727 (26.7k) s/step=0.613 ent=1.2311
+[moe4-rand] step   3550 ce=1.2020 aux=0.24153 avg=1.6424 lr=1.19e-04 tok/s=26734 (26.7k) s/step=0.613 ent=1.2375
+[moe4-rand] step   3600 ce=1.1905 aux=0.24151 avg=1.6387 lr=1.18e-04 tok/s=26738 (26.7k) s/step=0.613 ent=1.232
+[moe4-rand] step   3650 ce=1.0714 aux=0.24206 avg=1.6348 lr=1.17e-04 tok/s=26745 (26.7k) s/step=0.613 ent=1.232
+[moe4-rand] step   3700 ce=1.3000 aux=0.24158 avg=1.6307 lr=1.16e-04 tok/s=26749 (26.7k) s/step=0.612 ent=1.2316
+[moe4-rand] step   3750 ce=1.2678 aux=0.24164 avg=1.6265 lr=1.14e-04 tok/s=26756 (26.8k) s/step=0.612 ent=1.2303
+[moe4-rand] step   3800 ce=1.3902 aux=0.24173 avg=1.6224 lr=1.13e-04 tok/s=26761 (26.8k) s/step=0.612 ent=1.2276
+[moe4-rand] step   3850 ce=1.4104 aux=0.24147 avg=1.6183 lr=1.12e-04 tok/s=26767 (26.8k) s/step=0.612 ent=1.2253
+[moe4-rand] step   3900 ce=1.3403 aux=0.24139 avg=1.6144 lr=1.11e-04 tok/s=26772 (26.8k) s/step=0.612 ent=1.2221
+[moe4-rand] step   3950 ce=1.3542 aux=0.24147 avg=1.6103 lr=1.10e-04 tok/s=26778 (26.8k) s/step=0.612 ent=1.2299
+[moe4-rand]   EVAL step 4000 val_ce=1.2881 ppl=3.63
+[moe4-rand]   saved out/moe4-rand/latest.pt
+[moe4-rand] step   4000 ce=1.2739 aux=0.24142 avg=1.6070 lr=1.09e-04 tok/s=26744 (26.7k) s/step=0.613 ent=1.2266
+[moe4-rand] step   4050 ce=1.1284 aux=0.24175 avg=1.6034 lr=1.08e-04 tok/s=26751 (26.8k) s/step=0.612 ent=1.2302
+[moe4-rand] step   4100 ce=1.4431 aux=0.24149 avg=1.6001 lr=1.07e-04 tok/s=26756 (26.8k) s/step=0.612 ent=1.2278
+[moe4-rand] step   4150 ce=1.1922 aux=0.24173 avg=1.5965 lr=1.05e-04 tok/s=26761 (26.8k) s/step=0.612 ent=1.2338
+[moe4-rand] step   4200 ce=1.3063 aux=0.24178 avg=1.5933 lr=1.04e-04 tok/s=26765 (26.8k) s/step=0.612 ent=1.2246
+[moe4-rand] step   4250 ce=1.2003 aux=0.24145 avg=1.5895 lr=1.03e-04 tok/s=26770 (26.8k) s/step=0.612 ent=1.2281
+[moe4-rand] step   4300 ce=1.3141 aux=0.24144 avg=1.5857 lr=1.02e-04 tok/s=26774 (26.8k) s/step=0.612 ent=1.2255
+[moe4-rand] step   4350 ce=1.3694 aux=0.24139 avg=1.5828 lr=1.01e-04 tok/s=26779 (26.8k) s/step=0.612 ent=1.2191
+[moe4-rand] step   4400 ce=1.4326 aux=0.24154 avg=1.5794 lr=9.96e-05 tok/s=26783 (26.8k) s/step=0.612 ent=1.2213
+[moe4-rand] step   4450 ce=1.2168 aux=0.24131 avg=1.5765 lr=9.84e-05 tok/s=26788 (26.8k) s/step=0.612 ent=1.2284
+[moe4-rand]   EVAL step 4500 val_ce=1.2693 ppl=3.56
+[moe4-rand] step   4500 ce=1.4805 aux=0.24176 avg=1.5733 lr=9.72e-05 tok/s=26768 (26.8k) s/step=0.612 ent=1.2224
+[moe4-rand] step   4550 ce=1.2311 aux=0.24160 avg=1.5699 lr=9.60e-05 tok/s=26773 (26.8k) s/step=0.612 ent=1.2237
+[moe4-rand] step   4600 ce=1.2304 aux=0.24119 avg=1.5664 lr=9.48e-05 tok/s=26777 (26.8k) s/step=0.612 ent=1.2212
+[moe4-rand] step   4650 ce=1.2483 aux=0.24174 avg=1.5632 lr=9.35e-05 tok/s=26782 (26.8k) s/step=0.612 ent=1.2237
+[moe4-rand] step   4700 ce=1.2428 aux=0.24180 avg=1.5605 lr=9.23e-05 tok/s=26787 (26.8k) s/step=0.612 ent=1.2219
+[moe4-rand] step   4750 ce=1.1004 aux=0.24158 avg=1.5572 lr=9.11e-05 tok/s=26791 (26.8k) s/step=0.612 ent=1.2257
+[moe4-rand] step   4800 ce=1.1436 aux=0.24126 avg=1.5541 lr=8.99e-05 tok/s=26796 (26.8k) s/step=0.611 ent=1.2246
+[moe4-rand] step   4850 ce=1.2693 aux=0.24110 avg=1.5513 lr=8.87e-05 tok/s=26800 (26.8k) s/step=0.611 ent=1.2258
+[moe4-rand] step   4900 ce=1.2572 aux=0.24182 avg=1.5488 lr=8.74e-05 tok/s=26804 (26.8k) s/step=0.611 ent=1.223
+[moe4-rand] step   4950 ce=1.2540 aux=0.24150 avg=1.5459 lr=8.62e-05 tok/s=26808 (26.8k) s/step=0.611 ent=1.2221
+[moe4-rand]   EVAL step 5000 val_ce=1.2496 ppl=3.49
+[moe4-rand]   saved out/moe4-rand/latest.pt
+[moe4-rand] step   5000 ce=1.1796 aux=0.24144 avg=1.5431 lr=8.50e-05 tok/s=26781 (26.8k) s/step=0.612 ent=1.2206
+[moe4-rand] step   5050 ce=1.1326 aux=0.24142 avg=1.5399 lr=8.37e-05 tok/s=26784 (26.8k) s/step=0.612 ent=1.2199
+[moe4-rand] step   5100 ce=1.2856 aux=0.24118 avg=1.5374 lr=8.25e-05 tok/s=26787 (26.8k) s/step=0.612 ent=1.2202
+[moe4-rand] step   5150 ce=1.1109 aux=0.24112 avg=1.5345 lr=8.13e-05 tok/s=26790 (26.8k) s/step=0.612 ent=1.225
+[moe4-rand] step   5200 ce=1.1971 aux=0.24145 avg=1.5318 lr=8.00e-05 tok/s=26795 (26.8k) s/step=0.611 ent=1.2203
+[moe4-rand] step   5250 ce=1.0767 aux=0.24126 avg=1.5294 lr=7.88e-05 tok/s=26798 (26.8k) s/step=0.611 ent=1.2247
+[moe4-rand] step   5300 ce=1.3869 aux=0.24130 avg=1.5271 lr=7.76e-05 tok/s=26802 (26.8k) s/step=0.611 ent=1.2213
+[moe4-rand] step   5350 ce=1.3396 aux=0.24118 avg=1.5245 lr=7.63e-05 tok/s=26806 (26.8k) s/step=0.611 ent=1.2164
+[moe4-rand] step   5400 ce=1.4174 aux=0.24111 avg=1.5220 lr=7.51e-05 tok/s=26810 (26.8k) s/step=0.611 ent=1.2151
+[moe4-rand] step   5450 ce=1.2143 aux=0.24119 avg=1.5192 lr=7.39e-05 tok/s=26813 (26.8k) s/step=0.611 ent=1.2175
+[moe4-rand]   EVAL step 5500 val_ce=1.2324 ppl=3.43
+[moe4-rand] step   5500 ce=1.2020 aux=0.24121 avg=1.5164 lr=7.27e-05 tok/s=26797 (26.8k) s/step=0.611 ent=1.2181
+[moe4-rand] step   5550 ce=1.4071 aux=0.24123 avg=1.5139 lr=7.15e-05 tok/s=26800 (26.8k) s/step=0.611 ent=1.213
+[moe4-rand] step   5600 ce=1.2303 aux=0.24128 avg=1.5113 lr=7.02e-05 tok/s=26804 (26.8k) s/step=0.611 ent=1.2135
+[moe4-rand] step   5650 ce=1.1746 aux=0.24106 avg=1.5087 lr=6.90e-05 tok/s=26806 (26.8k) s/step=0.611 ent=1.2212
+[moe4-rand] step   5700 ce=1.2599 aux=0.24107 avg=1.5062 lr=6.78e-05 tok/s=26809 (26.8k) s/step=0.611 ent=1.2197
+[moe4-rand] step   5750 ce=1.3355 aux=0.24134 avg=1.5037 lr=6.66e-05 tok/s=26812 (26.8k) s/step=0.611 ent=1.2105
+[moe4-rand] step   5800 ce=1.0282 aux=0.24133 avg=1.5016 lr=6.54e-05 tok/s=26815 (26.8k) s/step=0.611 ent=1.2202
+[moe4-rand] step   5850 ce=1.1631 aux=0.24116 avg=1.4993 lr=6.42e-05 tok/s=26818 (26.8k) s/step=0.611 ent=1.2207
+[moe4-rand] step   5900 ce=1.1809 aux=0.24102 avg=1.4969 lr=6.31e-05 tok/s=26821 (26.8k) s/step=0.611 ent=1.2181
+[moe4-rand] step   5950 ce=1.3396 aux=0.24116 avg=1.4947 lr=6.19e-05 tok/s=26824 (26.8k) s/step=0.611 ent=1.2143
+[moe4-rand]   EVAL step 6000 val_ce=1.2162 ppl=3.37
+[moe4-rand]   saved out/moe4-rand/latest.pt
+[moe4-rand] step   6000 ce=1.4038 aux=0.24159 avg=1.4924 lr=6.07e-05 tok/s=26802 (26.8k) s/step=0.611 ent=1.2087
+[moe4-rand] step   6050 ce=1.1796 aux=0.24084 avg=1.4900 lr=5.95e-05 tok/s=26805 (26.8k) s/step=0.611 ent=1.2153
+[moe4-rand] step   6100 ce=1.1753 aux=0.24130 avg=1.4878 lr=5.84e-05 tok/s=26808 (26.8k) s/step=0.611 ent=1.2162
+[moe4-rand] step   6150 ce=1.1529 aux=0.24142 avg=1.4858 lr=5.72e-05 tok/s=26811 (26.8k) s/step=0.611 ent=1.2192
+[moe4-rand] step   6200 ce=1.1340 aux=0.24131 avg=1.4838 lr=5.61e-05 tok/s=26815 (26.8k) s/step=0.611 ent=1.2178
+[moe4-rand] step   6250 ce=1.0754 aux=0.24130 avg=1.4813 lr=5.50e-05 tok/s=26817 (26.8k) s/step=0.611 ent=1.2166
+[moe4-rand] step   6300 ce=1.2050 aux=0.24132 avg=1.4794 lr=5.39e-05 tok/s=26820 (26.8k) s/step=0.611 ent=1.2161
+[moe4-rand] step   6350 ce=1.1174 aux=0.24110 avg=1.4774 lr=5.27e-05 tok/s=26823 (26.8k) s/step=0.611 ent=1.2148
+[moe4-rand] step   6400 ce=1.4357 aux=0.24125 avg=1.4754 lr=5.16e-05 tok/s=26826 (26.8k) s/step=0.611 ent=1.2055
+[moe4-rand] step   6450 ce=1.2442 aux=0.24117 avg=1.4731 lr=5.05e-05 tok/s=26829 (26.8k) s/step=0.611 ent=1.2103
+[moe4-rand]   EVAL step 6500 val_ce=1.2014 ppl=3.32
+[moe4-rand] step   6500 ce=1.1691 aux=0.24156 avg=1.4713 lr=4.95e-05 tok/s=26815 (26.8k) s/step=0.611 ent=1.2196
+[moe4-rand] step   6550 ce=1.1626 aux=0.24123 avg=1.4692 lr=4.84e-05 tok/s=26818 (26.8k) s/step=0.611 ent=1.2154
+[moe4-rand] step   6600 ce=1.1423 aux=0.24126 avg=1.4673 lr=4.73e-05 tok/s=26822 (26.8k) s/step=0.611 ent=1.2144
+[moe4-rand] step   6650 ce=1.2668 aux=0.24119 avg=1.4655 lr=4.63e-05 tok/s=26825 (26.8k) s/step=0.611 ent=1.2162
+[moe4-rand] step   6700 ce=1.3108 aux=0.24138 avg=1.4638 lr=4.53e-05 tok/s=26828 (26.8k) s/step=0.611 ent=1.2121
+[moe4-rand] step   6750 ce=1.2840 aux=0.24098 avg=1.4620 lr=4.42e-05 tok/s=26831 (26.8k) s/step=0.611 ent=1.2092
+[moe4-rand] step   6800 ce=1.1322 aux=0.24097 avg=1.4599 lr=4.32e-05 tok/s=26835 (26.8k) s/step=0.611 ent=1.2135
+[moe4-rand] step   6850 ce=1.0546 aux=0.24111 avg=1.4579 lr=4.22e-05 tok/s=26837 (26.8k) s/step=0.610 ent=1.2151
+[moe4-rand] step   6900 ce=1.0962 aux=0.24117 avg=1.4561 lr=4.12e-05 tok/s=26840 (26.8k) s/step=0.610 ent=1.2124
+[moe4-rand] step   6950 ce=0.9291 aux=0.24105 avg=1.4542 lr=4.03e-05 tok/s=26842 (26.8k) s/step=0.610 ent=1.2182
+[moe4-rand]   EVAL step 7000 val_ce=1.1906 ppl=3.29
+[moe4-rand]   saved out/moe4-rand/latest.pt
+[moe4-rand] step   7000 ce=1.2282 aux=0.24126 avg=1.4521 lr=3.93e-05 tok/s=26824 (26.8k) s/step=0.611 ent=1.2137
+[moe4-rand] step   7050 ce=1.1688 aux=0.24125 avg=1.4503 lr=3.84e-05 tok/s=26826 (26.8k) s/step=0.611 ent=1.2096
+[moe4-rand] step   7100 ce=1.2611 aux=0.24119 avg=1.4487 lr=3.75e-05 tok/s=26830 (26.8k) s/step=0.611 ent=1.2089
+[moe4-rand] step   7150 ce=1.1284 aux=0.24114 avg=1.4471 lr=3.66e-05 tok/s=26833 (26.8k) s/step=0.611 ent=1.2153
+[moe4-rand] step   7200 ce=1.3079 aux=0.24087 avg=1.4452 lr=3.56e-05 tok/s=26836 (26.8k) s/step=0.611 ent=1.2111
+[moe4-rand] step   7250 ce=1.2563 aux=0.24112 avg=1.4437 lr=3.48e-05 tok/s=26839 (26.8k) s/step=0.610 ent=1.2075
+[moe4-rand] step   7300 ce=1.1896 aux=0.24110 avg=1.4421 lr=3.39e-05 tok/s=26841 (26.8k) s/step=0.610 ent=1.2079
+[moe4-rand] step   7350 ce=1.0501 aux=0.24091 avg=1.4402 lr=3.31e-05 tok/s=26844 (26.8k) s/step=0.610 ent=1.2146
+[moe4-rand] step   7400 ce=1.6713 aux=0.24194 avg=1.4383 lr=3.22e-05 tok/s=26846 (26.8k) s/step=0.610 ent=1.2083
+[moe4-rand] step   7450 ce=1.1887 aux=0.24126 avg=1.4367 lr=3.14e-05 tok/s=26849 (26.8k) s/step=0.610 ent=1.2149
+[moe4-rand]   EVAL step 7500 val_ce=1.1804 ppl=3.26
+[moe4-rand] step   7500 ce=1.3730 aux=0.24106 avg=1.4353 lr=3.06e-05 tok/s=26837 (26.8k) s/step=0.610 ent=1.2039
+[moe4-rand] step   7550 ce=1.2412 aux=0.24107 avg=1.4336 lr=2.98e-05 tok/s=26839 (26.8k) s/step=0.610 ent=1.2047
+[moe4-rand] step   7600 ce=1.0133 aux=0.24088 avg=1.4320 lr=2.91e-05 tok/s=26843 (26.8k) s/step=0.610 ent=1.2128
+[moe4-rand] step   7650 ce=1.2619 aux=0.24080 avg=1.4304 lr=2.83e-05 tok/s=26845 (26.8k) s/step=0.610 ent=1.2126
+[moe4-rand] step   7700 ce=0.9716 aux=0.24118 avg=1.4289 lr=2.76e-05 tok/s=26848 (26.8k) s/step=0.610 ent=1.2154
+[moe4-rand] step   7750 ce=1.1199 aux=0.24145 avg=1.4273 lr=2.69e-05 tok/s=26851 (26.9k) s/step=0.610 ent=1.2067
+[moe4-rand] step   7800 ce=1.0790 aux=0.24104 avg=1.4257 lr=2.62e-05 tok/s=26853 (26.9k) s/step=0.610 ent=1.2099
+[moe4-rand] step   7850 ce=1.1780 aux=0.24099 avg=1.4241 lr=2.55e-05 tok/s=26856 (26.9k) s/step=0.610 ent=1.2061
+[moe4-rand] step   7900 ce=1.2392 aux=0.24098 avg=1.4226 lr=2.49e-05 tok/s=26859 (26.9k) s/step=0.610 ent=1.2083
+[moe4-rand] step   7950 ce=1.0548 aux=0.24123 avg=1.4209 lr=2.42e-05 tok/s=26861 (26.9k) s/step=0.610 ent=1.2127
+[moe4-rand]   EVAL step 8000 val_ce=1.1715 ppl=3.23
+[moe4-rand]   saved out/moe4-rand/latest.pt
+[moe4-rand] step   8000 ce=1.0894 aux=0.24094 avg=1.4194 lr=2.36e-05 tok/s=26845 (26.8k) s/step=0.610 ent=1.2116
+[moe4-rand] step   8050 ce=1.1815 aux=0.24103 avg=1.4180 lr=2.30e-05 tok/s=26847 (26.8k) s/step=0.610 ent=1.2078
+[moe4-rand] step   8100 ce=0.9764 aux=0.24085 avg=1.4164 lr=2.25e-05 tok/s=26848 (26.8k) s/step=0.610 ent=1.2143
+[moe4-rand] step   8150 ce=1.2547 aux=0.24088 avg=1.4153 lr=2.19e-05 tok/s=26851 (26.9k) s/step=0.610 ent=1.2081
+[moe4-rand] step   8200 ce=1.2145 aux=0.24127 avg=1.4137 lr=2.14e-05 tok/s=26853 (26.9k) s/step=0.610 ent=1.2084
+[moe4-rand] step   8250 ce=1.2086 aux=0.24135 avg=1.4123 lr=2.09e-05 tok/s=26855 (26.9k) s/step=0.610 ent=1.2082
+[moe4-rand] step   8300 ce=0.9394 aux=0.24089 avg=1.4108 lr=2.04e-05 tok/s=26858 (26.9k) s/step=0.610 ent=1.2167
+[moe4-rand] step   8350 ce=1.2928 aux=0.24093 avg=1.4093 lr=1.99e-05 tok/s=26860 (26.9k) s/step=0.610 ent=1.2024
+[moe4-rand] step   8400 ce=1.0624 aux=0.24107 avg=1.4080 lr=1.94e-05 tok/s=26862 (26.9k) s/step=0.610 ent=1.2068
+[moe4-rand] step   8450 ce=1.1074 aux=0.24114 avg=1.4067 lr=1.90e-05 tok/s=26865 (26.9k) s/step=0.610 ent=1.211
+[moe4-rand]   EVAL step 8500 val_ce=1.1644 ppl=3.20
+[moe4-rand] step   8500 ce=1.1783 aux=0.24091 avg=1.4053 lr=1.86e-05 tok/s=26854 (26.9k) s/step=0.610 ent=1.2092
+[moe4-rand] step   8550 ce=1.1371 aux=0.24106 avg=1.4038 lr=1.82e-05 tok/s=26856 (26.9k) s/step=0.610 ent=1.2131
+[moe4-rand] step   8600 ce=1.2068 aux=0.24092 avg=1.4026 lr=1.79e-05 tok/s=26858 (26.9k) s/step=0.610 ent=1.2041
+[moe4-rand] step   8650 ce=1.0486 aux=0.24063 avg=1.4011 lr=1.75e-05 tok/s=26860 (26.9k) s/step=0.610 ent=1.2121
+[moe4-rand] step   8700 ce=1.2969 aux=0.24108 avg=1.3998 lr=1.72e-05 tok/s=26862 (26.9k) s/step=0.610 ent=1.2027
+[moe4-rand] step   8750 ce=1.1077 aux=0.24095 avg=1.3984 lr=1.69e-05 tok/s=26865 (26.9k) s/step=0.610 ent=1.2081
+[moe4-rand] step   8800 ce=1.1551 aux=0.24112 avg=1.3973 lr=1.66e-05 tok/s=26867 (26.9k) s/step=0.610 ent=1.2084
+[moe4-rand] step   8850 ce=1.1220 aux=0.24114 avg=1.3961 lr=1.64e-05 tok/s=26869 (26.9k) s/step=0.610 ent=1.2075
+[moe4-rand] step   8900 ce=1.1406 aux=0.24094 avg=1.3948 lr=1.61e-05 tok/s=26871 (26.9k) s/step=0.610 ent=1.206
+[moe4-rand] step   8950 ce=1.0433 aux=0.24084 avg=1.3935 lr=1.59e-05 tok/s=26873 (26.9k) s/step=0.610 ent=1.2069
+[moe4-rand]   EVAL step 9000 val_ce=1.1596 ppl=3.19
+[moe4-rand]   saved out/moe4-rand/latest.pt
+[moe4-rand] step   9000 ce=1.1715 aux=0.24101 avg=1.3923 lr=1.57e-05 tok/s=26859 (26.9k) s/step=0.610 ent=1.2072
+[moe4-rand] step   9050 ce=1.0374 aux=0.24093 avg=1.3910 lr=1.55e-05 tok/s=26861 (26.9k) s/step=0.610 ent=1.2087
+[moe4-rand] step   9100 ce=1.1395 aux=0.24109 avg=1.3896 lr=1.54e-05 tok/s=26863 (26.9k) s/step=0.610 ent=1.2023
+[moe4-rand] step   9150 ce=1.1194 aux=0.24111 avg=1.3883 lr=1.53e-05 tok/s=26865 (26.9k) s/step=0.610 ent=1.2043
+[moe4-rand] step   9200 ce=1.0621 aux=0.24091 avg=1.3870 lr=1.52e-05 tok/s=26867 (26.9k) s/step=0.610 ent=1.2104
+[moe4-rand] step   9250 ce=1.0358 aux=0.24094 avg=1.3858 lr=1.51e-05 tok/s=26869 (26.9k) s/step=0.610 ent=1.2121
+[moe4-rand] step   9300 ce=1.1859 aux=0.24091 avg=1.3846 lr=1.50e-05 tok/s=26871 (26.9k) s/step=0.610 ent=1.2068
+[moe4-rand] step   9350 ce=0.8897 aux=0.24096 avg=1.3835 lr=1.50e-05 tok/s=26873 (26.9k) s/step=0.610 ent=1.2137
+[moe4-rand] step   9399 ce=1.0022 aux=0.24079 avg=1.3823 lr=1.50e-05 tok/s=26875 (26.9k) s/step=0.610 ent=1.2084
+[job moe4-rand] xong: steps=9400 last_ce=1.0022 best_ppl=3.1885150790840697 peak_vram=3415 MiB
+===== [run_job] attempt 1 exit=0 step -1 -> 9400  2026-11-28 19:55:45 =====
+[run_job] exit=0 → job chạy xong
+[run_job] moe4-rand HOÀN THÀNH ở step=9400

@@ -23,7 +23,8 @@ from src.train.checkpoint import load_checkpoint, save_checkpoint
 
 @dataclass
 class TrainSummary:
-    steps_ran: int = 0
+    steps_ran: int = 0          # số step chạy RIÊNG trong lần này (sau resume)
+    final_step: int = 0         # step TOÀN CỤC khi dừng — con số phải dùng trong báo cáo
     first_loss: float = float("nan")
     last_loss: float = float("nan")
     min_loss: float = float("inf")
@@ -229,6 +230,7 @@ class Trainer:
         save_checkpoint(latest, self.model, self.opt, total_steps,
                         self._extra(finished=total_steps >= tcfg.max_steps))
         s.steps_ran = total_steps - start
+        s.final_step = total_steps
         s.last_loss = last_ce
         if torch.cuda.is_available() and self.device.type == "cuda":
             s.peak_vram_mib = torch.cuda.max_memory_allocated() / 2**20

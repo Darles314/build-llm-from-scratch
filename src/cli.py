@@ -157,7 +157,7 @@ def cmd_train(a) -> int:
 
     tr = Trainer(model, tcfg, stream, ev, dev, tcfg.out_dir, job, init_from, moe_init)
     s = tr.train(max_steps=a.max_steps, resume=not a.fresh)
-    print(f"[job {job}] xong: steps={s.steps_ran} last_ce={s.last_loss:.4f} "
+    print(f"[job {job}] xong: step_toàn_cục={s.final_step} steps_lần_này={s.steps_ran} last_ce={s.last_loss:.4f} "
           f"best_ppl={s.best_val_ppl} peak_vram={s.peak_vram_mib:.0f} MiB")
     return 0
 

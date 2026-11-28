@@ -163,21 +163,34 @@ class ModelConfig:
         total = self.n_layer * per_layer + d  # ln_f (head dùng chung embedding khi tied)
         return total + self.vocab_size * d
 
+    @property
+    def n_experts_active(self) -> int:
+        """Số expert chạy thật mỗi token: `moe_mode=dense` bật CẢ N expert, không phải top_k.
+
+        Bug đã gặp 28/11: ablation `moe_mode=dense` in ra active=63.2M / compute_ratio=1.724
+        (hệt bản sparse) dù thực tế nó chạy cả 4 expert -> bảng 3 sẽ sai cột định giá compute,
+        đúng cột mà AGENTS §5 bắt buộc phải có khi kết luận về MoE.
+        """
+        if not self.use_moe:
+            return 0
+        return self.n_expert if self.moe_mode == "dense" else self.moe_top_k
+
     def n_params_active(self) -> int:
         """Tham số 'chạy' mỗi step/token: MoE sparse chỉ dùng top_k experts (bảng 3).
 
         Với MoE4 full-width (e=1344, k=2): 112.8M total -> 63.2M active.
         MoE8 full-width cũng 63.2M active (top-2 x 1344) nhưng 212M total.
+        `moe_mode=dense`: không có expert nào nằm idle -> active = total.
         """
         if not self.use_moe:
             return self.n_params()
-        idle = (self.n_expert - self.moe_top_k) * 3 * self.d_model * self.expert_hidden
+        idle = (self.n_expert - self.n_experts_active) * 3 * self.d_model * self.expert_hidden
         return self.n_params() - self.n_layer * idle
 
     def compute_ratio_vs_dense(self) -> float:
         """Tỉ lệ FLOPs/token của MoE so với dense (định giá throughput công bằng ở bảng 3).
 
-        Phần attention không đổi; phần FFN chạy top_k experts nên gấp top_k lần.
+        Phần attention không đổi; phần FFN chạy `n_experts_active` experts nên gấp ngần ấy lần.
         Với e=ffn_hidden, top_k=2: (attn + 2*FFN) / (attn + FFN) ~ 1.72x trên lớp.
         """
         d = self.d_model
@@ -185,7 +198,7 @@ class ModelConfig:
         ffn = 3 * d * self.ffn_hidden
         if not self.use_moe:
             return 1.0
-        moe = attn + self.moe_top_k * 3 * d * self.expert_hidden
+        moe = attn + self.n_experts_active * 3 * d * self.expert_hidden
         return moe / (attn + ffn)
 
     def kv_bytes_per_token(self, bytes_per_el: int = 2) -> int:

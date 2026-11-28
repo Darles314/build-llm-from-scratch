@@ -30,43 +30,50 @@ run() {  # in lệnh ra log rồi chạy
 
 [ -f "$DENSE" ] || { echo "thiếu $DENSE — chạy job 1 trước"; exit 1; }
 
-echo "=== [1/7] dense 512: bảng 2 (KV profiling + GQA/MHA) + PPL + bảng 5 (quant) ==="
+echo "=== [1/8] dense 512: bảng 2 (KV profiling + GQA/MHA) + PPL + bảng 5 (quant) ==="
 run --ckpt "$DENSE" --what profile ppl quant --lengths 128 512 --batches 1 8 --gqa --quant-niah-per-cell 5
 
 if [ -f "$MOE" ]; then
-  echo "=== [2/7] MoE4: bảng 2 + PPL + bảng 5 (MoE phải có đủ cột params/active/compute) ==="
+  echo "=== [2/8] MoE4: bảng 2 + PPL + bảng 5 (MoE phải có đủ cột params/active/compute) ==="
   run --ckpt "$MOE" --what profile ppl quant --lengths 128 512 --batches 1 8 --quant-niah-per-cell 5
 else
   echo "[eval_all] bỏ qua MoE (thiếu $MOE)"
 fi
 
 if [ -f "$LONG" ]; then
-  echo "=== [3/7] longctx 2048: bảng 2 @2048 + PPL@{512,1024,2048} + quant + NIAH 300 probe ==="
+  echo "=== [3/8] longctx 2048: bảng 2 @2048 + PPL@{512,1024,2048} + quant + NIAH 300 probe ==="
   run --ckpt "$LONG" --what profile ppl quant niah --lengths 512 1024 2048 --batches 1 8 --gqa --quant-niah-per-cell 5
   if [ -f "$NEEDLE" ]; then
-    echo "=== [4/7] model SAU needle-FT: NIAH (so với hàng không FT ở [3/7]) + PPL kiểm tra quên dữ liệu ==="
+    echo "=== [4/8] model SAU needle-FT: NIAH (so với hàng không FT ở [3/8]) + PPL kiểm tra quên dữ liệu ==="
     run --ckpt "$LONG" --needle-ckpt "$NEEDLE" --what niah --niah-skip-base
     run --ckpt "$NEEDLE" --what ppl --ppl-lengths 512 1024 2048
   else
-    echo "[eval_all] CHƯA có $NEEDLE — chạy job 5 (HUONG_DAN_CHAY §6.5) rồi chạy lại bước [4/7]"
+    echo "[eval_all] CHƯA có $NEEDLE — chạy job 5 (HUONG_DAN_CHAY §6.5) rồi chạy lại bước [4/8]"
   fi
 else
   echo "[eval_all] bỏ qua longctx (thiếu $LONG)"
 fi
 
-echo "=== [5/7] baseline '512 + linear interpolation, KHÔNG fine-tune' cho bảng 4 ==="
+echo "=== [5/8] baseline '512 + linear interpolation, KHÔNG fine-tune' cho bảng 4 ==="
 run --ckpt "$DENSE" --what ppl niah --rope-scaling linear --rope-factor 4 \
     --ppl-lengths 512 1024 2048 --niah-lengths 512 1024 2048
 
 PURE=${PURE:-out/needle_pure/latest.pt}
 if [ -f "$PURE" ]; then
-  echo "=== [6/7] ablation: needle-FT THUẦN (không trộn LM) — so PPL/NIAH với bản trộn ở [4/7] ==="
+  echo "=== [6/8] ablation: needle-FT THUẦN (không trộn LM) — so PPL/NIAH với bản trộn ở [4/8] ==="
   run --ckpt "$PURE" --what ppl niah --ppl-lengths 512 1024 2048
 else
   echo "[eval_all] bỏ qua ablation thuần (thiếu $PURE)"
 fi
 
-echo "=== [7/7] bảng 6 — error analysis có nhãn nguyên nhân (out/cases.md) ==="
+echo "=== [7/8] bảng 5 (thiếu): NIAH SAU LƯỢNG HÓA phải đo trên model needle, không phải model 0% ==="
+if [ -f "$NEEDLE" ]; then
+  run --ckpt "$NEEDLE" --what quant --quant-niah-per-cell 5 --quant-modes none int8_dynamic fp8_static
+else
+  echo "[eval_all] bỏ qua bước [7/7] (thiếu $NEEDLE)"
+fi
+
+echo "=== [8/8] bảng 6 — error analysis có nhãn nguyên nhân (out/cases.md) ==="
 $CLI cases --per-source 3 || echo "[eval_all] CẢNH BÁO: bước cases lỗi (exit=$?)"
 
 echo

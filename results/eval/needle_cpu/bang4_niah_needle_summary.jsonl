@@ -1,0 +1,18 @@
+{"length": 512, "depth": 0.1, "n": 20, "correct": 20, "acc": 1.0}
+{"length": 512, "depth": 0.3, "n": 20, "correct": 20, "acc": 1.0}
+{"length": 512, "depth": 0.5, "n": 20, "correct": 20, "acc": 1.0}
+{"length": 512, "depth": 0.7, "n": 20, "correct": 20, "acc": 1.0}
+{"length": 512, "depth": 0.9, "n": 20, "correct": 20, "acc": 1.0}
+{"length": 1024, "depth": 0.1, "n": 20, "correct": 20, "acc": 1.0}
+{"length": 1024, "depth": 0.3, "n": 20, "correct": 20, "acc": 1.0}
+{"length": 1024, "depth": 0.5, "n": 20, "correct": 20, "acc": 1.0}
+{"length": 1024, "depth": 0.7, "n": 20, "correct": 20, "acc": 1.0}
+{"length": 1024, "depth": 0.9, "n": 20, "correct": 20, "acc": 1.0}
+{"length": 2048, "depth": 0.1, "n": 20, "correct": 20, "acc": 1.0}
+{"length": 2048, "depth": 0.3, "n": 20, "correct": 20, "acc": 1.0}
+{"length": 2048, "depth": 0.5, "n": 20, "correct": 20, "acc": 1.0}
+{"length": 2048, "depth": 0.7, "n": 20, "correct": 20, "acc": 1.0}
+{"length": 2048, "depth": 0.9, "n": 20, "correct": 20, "acc": 1.0}
+{"length": 512, "acc_overall": 1.0, "acc_middle": 1.0, "n_cells": 5}
+{"length": 1024, "acc_overall": 1.0, "acc_middle": 1.0, "n_cells": 5}
+{"length": 2048, "acc_overall": 1.0, "acc_middle": 1.0, "n_cells": 5}

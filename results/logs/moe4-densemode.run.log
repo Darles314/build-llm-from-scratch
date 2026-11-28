@@ -1,0 +1,231 @@
+===== [run_job] moe4-densemode bắt đầu 2026-11-28 21:31:48 config=configs/moe4.yaml =====
+[run_job] tiến độ thật của python nằm trong out/moe4-densemode/run.log — tail file đó để xem từng step.
+===== [run_job] attempt 1/50 từ step=-1  2026-11-28 21:31:49 =====
+[preflight] VRAM free=15628 MiB · MemAvailable=28031 MiB · swap_used=0% 
+[override] model.moe_mode: sparse -> dense
+[device] VRAM còn trống 15,491 / 15,841 MiB
+[job moe4-densemode] model: total=112,760,832 active=63,215,616 compute_ratio=1.724 kv=12288 B/tok
+[job moe4-densemode] device=cuda block=512 tokens/step=16,384 max_steps=9,400 lr=0.00015 warmup=800
+[job moe4-densemode] init_from=out/base512/best.pt moe_init=dense_copy
+[job moe4-densemode] dense_copy: đã phá đối xứng router ở 12 layer (nhiễu std=0.02, seed 1337)
+[job moe4-densemode] params thật = 112,760,832
+[moe4-densemode] step      0 ce=1.2203 aux=0.14750 avg=1.2203 lr=1.90e-07 tok/s=19491 (19.5k) s/step=0.841 ent=1.3149
+[moe4-densemode] step     50 ce=1.5494 aux=0.14593 avg=1.1656 lr=9.56e-06 tok/s=23750 (23.8k) s/step=0.690 ent=1.3175
+[moe4-densemode] step    100 ce=0.9077 aux=0.14381 avg=1.1660 lr=1.89e-05 tok/s=23768 (23.8k) s/step=0.689 ent=1.3167
+[moe4-densemode] step    150 ce=1.0739 aux=0.13945 avg=1.1682 lr=2.83e-05 tok/s=23771 (23.8k) s/step=0.689 ent=1.3223
+[moe4-densemode] step    200 ce=1.2457 aux=0.13464 avg=1.1714 lr=3.77e-05 tok/s=23766 (23.8k) s/step=0.689 ent=1.3282
+[moe4-densemode] step    250 ce=1.2443 aux=0.12988 avg=1.1750 lr=4.71e-05 tok/s=23770 (23.8k) s/step=0.689 ent=1.3304
+[moe4-densemode] step    300 ce=1.0025 aux=0.12655 avg=1.1774 lr=5.64e-05 tok/s=23767 (23.8k) s/step=0.689 ent=1.3346
+[moe4-densemode] step    350 ce=1.2510 aux=0.12475 avg=1.1739 lr=6.58e-05 tok/s=23766 (23.8k) s/step=0.689 ent=1.3365
+[moe4-densemode] step    400 ce=1.4362 aux=0.12299 avg=1.1737 lr=7.52e-05 tok/s=23766 (23.8k) s/step=0.689 ent=1.3401
+[moe4-densemode] step    450 ce=1.1808 aux=0.12229 avg=1.1742 lr=8.46e-05 tok/s=23764 (23.8k) s/step=0.689 ent=1.3435
+[moe4-densemode]   EVAL step 500 val_ce=1.1813 ppl=3.26
+[moe4-densemode] step    500 ce=1.0118 aux=0.12209 avg=1.1750 lr=9.39e-05 tok/s=23565 (23.6k) s/step=0.695 ent=1.3469
+[moe4-densemode] step    550 ce=1.4068 aux=0.12184 avg=1.1792 lr=1.03e-04 tok/s=23580 (23.6k) s/step=0.695 ent=1.35
+[moe4-densemode] step    600 ce=1.1833 aux=0.12167 avg=1.1829 lr=1.13e-04 tok/s=23597 (23.6k) s/step=0.694 ent=1.3529
+[moe4-densemode] step    650 ce=0.9724 aux=0.12146 avg=1.1870 lr=1.22e-04 tok/s=23609 (23.6k) s/step=0.694 ent=1.3555
+[moe4-densemode] step    700 ce=1.1745 aux=0.12128 avg=1.1904 lr=1.31e-04 tok/s=23619 (23.6k) s/step=0.694 ent=1.358
+[moe4-densemode] step    750 ce=1.3176 aux=0.12131 avg=1.1923 lr=1.41e-04 tok/s=23629 (23.6k) s/step=0.693 ent=1.3603
+[moe4-densemode] step    800 ce=1.1037 aux=0.12116 avg=1.1974 lr=1.50e-04 tok/s=23635 (23.6k) s/step=0.693 ent=1.3619
+[moe4-densemode] step    850 ce=1.2065 aux=0.12106 avg=1.2010 lr=1.50e-04 tok/s=23644 (23.6k) s/step=0.693 ent=1.3646
+[moe4-densemode] step    900 ce=1.0549 aux=0.12102 avg=1.2017 lr=1.50e-04 tok/s=23650 (23.7k) s/step=0.693 ent=1.3652
+[moe4-densemode] step    950 ce=1.1800 aux=0.12107 avg=1.2026 lr=1.50e-04 tok/s=23657 (23.7k) s/step=0.693 ent=1.3662
+[moe4-densemode]   EVAL step 1000 val_ce=1.2141 ppl=3.37
+[moe4-densemode]   saved out/moe4-densemode/latest.pt
+[moe4-densemode] step   1000 ce=1.1657 aux=0.12092 avg=1.2017 lr=1.50e-04 tok/s=23562 (23.6k) s/step=0.695 ent=1.3677
+[moe4-densemode] step   1050 ce=1.2019 aux=0.12102 avg=1.2025 lr=1.50e-04 tok/s=23572 (23.6k) s/step=0.695 ent=1.368
+[moe4-densemode] step   1100 ce=1.2148 aux=0.12084 avg=1.2054 lr=1.50e-04 tok/s=23580 (23.6k) s/step=0.695 ent=1.3692
+[moe4-densemode] step   1150 ce=1.2379 aux=0.12086 avg=1.2060 lr=1.49e-04 tok/s=23587 (23.6k) s/step=0.695 ent=1.3698
+[moe4-densemode] step   1200 ce=1.2327 aux=0.12096 avg=1.2070 lr=1.49e-04 tok/s=23595 (23.6k) s/step=0.694 ent=1.3699
+[moe4-densemode] step   1250 ce=1.1716 aux=0.12087 avg=1.2081 lr=1.49e-04 tok/s=23601 (23.6k) s/step=0.694 ent=1.3705
+[moe4-densemode] step   1300 ce=1.2523 aux=0.12075 avg=1.2081 lr=1.49e-04 tok/s=23608 (23.6k) s/step=0.694 ent=1.371
+[moe4-densemode] step   1350 ce=1.2893 aux=0.12073 avg=1.2083 lr=1.49e-04 tok/s=23613 (23.6k) s/step=0.694 ent=1.3714
+[moe4-densemode] step   1400 ce=1.1671 aux=0.12075 avg=1.2092 lr=1.48e-04 tok/s=23619 (23.6k) s/step=0.694 ent=1.3717
+[moe4-densemode] step   1450 ce=1.2009 aux=0.12077 avg=1.2093 lr=1.48e-04 tok/s=23624 (23.6k) s/step=0.694 ent=1.3717
+[moe4-densemode]   EVAL step 1500 val_ce=1.2165 ppl=3.38
+[moe4-densemode] step   1500 ce=0.9856 aux=0.12071 avg=1.2113 lr=1.48e-04 tok/s=23573 (23.6k) s/step=0.695 ent=1.3723
+[moe4-densemode] step   1550 ce=1.1381 aux=0.12069 avg=1.2116 lr=1.47e-04 tok/s=23579 (23.6k) s/step=0.695 ent=1.3726
+[moe4-densemode] step   1600 ce=1.1435 aux=0.12070 avg=1.2120 lr=1.47e-04 tok/s=23585 (23.6k) s/step=0.695 ent=1.3723
+[moe4-densemode] step   1650 ce=1.2664 aux=0.12065 avg=1.2125 lr=1.47e-04 tok/s=23591 (23.6k) s/step=0.694 ent=1.3729
+[moe4-densemode] step   1700 ce=1.3275 aux=0.12067 avg=1.2127 lr=1.46e-04 tok/s=23592 (23.6k) s/step=0.694 ent=1.3727
+[moe4-densemode] step   1750 ce=1.2236 aux=0.12063 avg=1.2140 lr=1.46e-04 tok/s=23597 (23.6k) s/step=0.694 ent=1.3728
+[moe4-densemode] step   1800 ce=1.2218 aux=0.12066 avg=1.2140 lr=1.46e-04 tok/s=23601 (23.6k) s/step=0.694 ent=1.3722
+[moe4-densemode] step   1850 ce=1.0528 aux=0.12069 avg=1.2147 lr=1.45e-04 tok/s=23605 (23.6k) s/step=0.694 ent=1.3727
+[moe4-densemode] step   1900 ce=1.0723 aux=0.12060 avg=1.2151 lr=1.45e-04 tok/s=23610 (23.6k) s/step=0.694 ent=1.3727
+[moe4-densemode] step   1950 ce=0.9798 aux=0.12068 avg=1.2159 lr=1.44e-04 tok/s=23613 (23.6k) s/step=0.694 ent=1.3726
+[moe4-densemode]   EVAL step 2000 val_ce=1.2122 ppl=3.36
+[moe4-densemode]   saved out/moe4-densemode/latest.pt
+[moe4-densemode] step   2000 ce=1.2339 aux=0.12062 avg=1.2153 lr=1.44e-04 tok/s=23562 (23.6k) s/step=0.695 ent=1.3726
+[moe4-densemode] step   2050 ce=1.0210 aux=0.12063 avg=1.2149 lr=1.43e-04 tok/s=23566 (23.6k) s/step=0.695 ent=1.3726
+[moe4-densemode] step   2100 ce=1.2625 aux=0.12065 avg=1.2146 lr=1.43e-04 tok/s=23571 (23.6k) s/step=0.695 ent=1.3717
+[moe4-densemode] step   2150 ce=1.2482 aux=0.12059 avg=1.2149 lr=1.42e-04 tok/s=23575 (23.6k) s/step=0.695 ent=1.372
+[moe4-densemode] step   2200 ce=2.1908 aux=0.12153 avg=1.2167 lr=1.41e-04 tok/s=23579 (23.6k) s/step=0.695 ent=1.3715
+[moe4-densemode] step   2250 ce=1.1786 aux=0.12054 avg=1.2172 lr=1.41e-04 tok/s=23583 (23.6k) s/step=0.695 ent=1.3724
+[moe4-densemode] step   2300 ce=1.2756 aux=0.12059 avg=1.2170 lr=1.40e-04 tok/s=23587 (23.6k) s/step=0.695 ent=1.372
+[moe4-densemode] step   2350 ce=1.0464 aux=0.12053 avg=1.2173 lr=1.39e-04 tok/s=23591 (23.6k) s/step=0.694 ent=1.3714
+[moe4-densemode] step   2400 ce=1.0860 aux=0.12056 avg=1.2185 lr=1.39e-04 tok/s=23594 (23.6k) s/step=0.694 ent=1.3714
+[moe4-densemode] step   2450 ce=1.2411 aux=0.12060 avg=1.2183 lr=1.38e-04 tok/s=23598 (23.6k) s/step=0.694 ent=1.3705
+[moe4-densemode]   EVAL step 2500 val_ce=1.2086 ppl=3.35
+[moe4-densemode] step   2500 ce=0.9988 aux=0.12053 avg=1.2183 lr=1.37e-04 tok/s=23568 (23.6k) s/step=0.695 ent=1.3719
+[moe4-densemode] step   2550 ce=1.2097 aux=0.12058 avg=1.2183 lr=1.37e-04 tok/s=23572 (23.6k) s/step=0.695 ent=1.3714
+[moe4-densemode] step   2600 ce=1.2225 aux=0.12059 avg=1.2183 lr=1.36e-04 tok/s=23576 (23.6k) s/step=0.695 ent=1.3703
+[moe4-densemode] step   2650 ce=1.2194 aux=0.12058 avg=1.2183 lr=1.35e-04 tok/s=23579 (23.6k) s/step=0.695 ent=1.3699
+[moe4-densemode] step   2700 ce=1.1217 aux=0.12057 avg=1.2182 lr=1.34e-04 tok/s=23583 (23.6k) s/step=0.695 ent=1.3705
+[moe4-densemode] step   2750 ce=1.1191 aux=0.12056 avg=1.2180 lr=1.34e-04 tok/s=23586 (23.6k) s/step=0.695 ent=1.3704
+[moe4-densemode] step   2800 ce=1.2581 aux=0.12055 avg=1.2174 lr=1.33e-04 tok/s=23589 (23.6k) s/step=0.695 ent=1.3693
+[moe4-densemode] step   2850 ce=1.2055 aux=0.12051 avg=1.2174 lr=1.32e-04 tok/s=23592 (23.6k) s/step=0.694 ent=1.3697
+[moe4-densemode] step   2900 ce=1.1490 aux=0.12059 avg=1.2174 lr=1.31e-04 tok/s=23595 (23.6k) s/step=0.694 ent=1.369
+[moe4-densemode] step   2950 ce=1.2085 aux=0.12057 avg=1.2169 lr=1.30e-04 tok/s=23598 (23.6k) s/step=0.694 ent=1.3693
+[moe4-densemode]   EVAL step 3000 val_ce=1.1997 ppl=3.32
+[moe4-densemode]   saved out/moe4-densemode/latest.pt
+[moe4-densemode] step   3000 ce=1.2284 aux=0.12059 avg=1.2170 lr=1.29e-04 tok/s=23563 (23.6k) s/step=0.695 ent=1.3679
+[moe4-densemode] step   3050 ce=1.1180 aux=0.12054 avg=1.2177 lr=1.28e-04 tok/s=23566 (23.6k) s/step=0.695 ent=1.3691
+[moe4-densemode] step   3100 ce=1.0998 aux=0.12050 avg=1.2179 lr=1.28e-04 tok/s=23569 (23.6k) s/step=0.695 ent=1.3694
+[moe4-densemode] step   3150 ce=1.3440 aux=0.12049 avg=1.2185 lr=1.27e-04 tok/s=23572 (23.6k) s/step=0.695 ent=1.369
+[moe4-densemode] step   3200 ce=1.4359 aux=0.12060 avg=1.2190 lr=1.26e-04 tok/s=23575 (23.6k) s/step=0.695 ent=1.3668
+[moe4-densemode] step   3250 ce=1.0305 aux=0.12050 avg=1.2187 lr=1.25e-04 tok/s=23578 (23.6k) s/step=0.695 ent=1.3668
+[moe4-densemode] step   3300 ce=1.2339 aux=0.12058 avg=1.2184 lr=1.24e-04 tok/s=23581 (23.6k) s/step=0.695 ent=1.3662
+[moe4-densemode] step   3350 ce=1.2940 aux=0.12061 avg=1.2188 lr=1.23e-04 tok/s=23583 (23.6k) s/step=0.695 ent=1.3656
+[moe4-densemode] step   3400 ce=1.2301 aux=0.12058 avg=1.2180 lr=1.22e-04 tok/s=23586 (23.6k) s/step=0.695 ent=1.3655
+[moe4-densemode] step   3450 ce=0.9828 aux=0.12055 avg=1.2174 lr=1.21e-04 tok/s=23588 (23.6k) s/step=0.695 ent=1.367
+[moe4-densemode]   EVAL step 3500 val_ce=1.1934 ppl=3.30
+[moe4-densemode] step   3500 ce=1.1959 aux=0.12052 avg=1.2173 lr=1.20e-04 tok/s=23568 (23.6k) s/step=0.695 ent=1.3665
+[moe4-densemode] step   3550 ce=1.0610 aux=0.12055 avg=1.2169 lr=1.19e-04 tok/s=23570 (23.6k) s/step=0.695 ent=1.3665
+[moe4-densemode] step   3600 ce=1.0876 aux=0.12052 avg=1.2173 lr=1.18e-04 tok/s=23573 (23.6k) s/step=0.695 ent=1.3668
+[moe4-densemode] step   3650 ce=0.9645 aux=0.12052 avg=1.2175 lr=1.17e-04 tok/s=23575 (23.6k) s/step=0.695 ent=1.3664
+[moe4-densemode] step   3700 ce=1.1560 aux=0.12050 avg=1.2172 lr=1.16e-04 tok/s=23577 (23.6k) s/step=0.695 ent=1.367
+[moe4-densemode] step   3750 ce=1.1522 aux=0.12048 avg=1.2170 lr=1.14e-04 tok/s=23580 (23.6k) s/step=0.695 ent=1.366
+[moe4-densemode] step   3800 ce=1.2565 aux=0.12051 avg=1.2167 lr=1.13e-04 tok/s=23583 (23.6k) s/step=0.695 ent=1.3655
+[moe4-densemode] step   3850 ce=1.3136 aux=0.12051 avg=1.2163 lr=1.12e-04 tok/s=23585 (23.6k) s/step=0.695 ent=1.3661
+[moe4-densemode] step   3900 ce=1.2259 aux=0.12050 avg=1.2160 lr=1.11e-04 tok/s=23588 (23.6k) s/step=0.695 ent=1.3656
+[moe4-densemode] step   3950 ce=1.2539 aux=0.12057 avg=1.2155 lr=1.10e-04 tok/s=23590 (23.6k) s/step=0.695 ent=1.3647
+[moe4-densemode]   EVAL step 4000 val_ce=1.1839 ppl=3.27
+[moe4-densemode]   saved out/moe4-densemode/latest.pt
+[moe4-densemode] step   4000 ce=1.1595 aux=0.12048 avg=1.2156 lr=1.09e-04 tok/s=23564 (23.6k) s/step=0.695 ent=1.3649
+[moe4-densemode] step   4050 ce=1.0143 aux=0.12049 avg=1.2154 lr=1.08e-04 tok/s=23567 (23.6k) s/step=0.695 ent=1.366
+[moe4-densemode] step   4100 ce=1.3305 aux=0.12045 avg=1.2154 lr=1.07e-04 tok/s=23569 (23.6k) s/step=0.695 ent=1.3648
+[moe4-densemode] step   4150 ce=1.0612 aux=0.12052 avg=1.2151 lr=1.05e-04 tok/s=23571 (23.6k) s/step=0.695 ent=1.3649
+[moe4-densemode] step   4200 ce=1.1902 aux=0.12057 avg=1.2150 lr=1.04e-04 tok/s=23573 (23.6k) s/step=0.695 ent=1.3614
+[moe4-densemode] step   4250 ce=1.1023 aux=0.12050 avg=1.2144 lr=1.03e-04 tok/s=23575 (23.6k) s/step=0.695 ent=1.365
+[moe4-densemode] step   4300 ce=1.2180 aux=0.12050 avg=1.2137 lr=1.02e-04 tok/s=23578 (23.6k) s/step=0.695 ent=1.3641
+[moe4-densemode] step   4350 ce=1.2742 aux=0.12055 avg=1.2139 lr=1.01e-04 tok/s=23580 (23.6k) s/step=0.695 ent=1.364
+[moe4-densemode] step   4400 ce=1.3480 aux=0.12052 avg=1.2134 lr=9.96e-05 tok/s=23582 (23.6k) s/step=0.695 ent=1.3631
+[moe4-densemode] step   4450 ce=1.1162 aux=0.12050 avg=1.2133 lr=9.84e-05 tok/s=23584 (23.6k) s/step=0.695 ent=1.3619
+[moe4-densemode]   EVAL step 4500 val_ce=1.1756 ppl=3.24
+[moe4-densemode] step   4500 ce=1.3649 aux=0.12053 avg=1.2129 lr=9.72e-05 tok/s=23561 (23.6k) s/step=0.695 ent=1.3614
+[moe4-densemode] step   4550 ce=1.1335 aux=0.12052 avg=1.2123 lr=9.60e-05 tok/s=23563 (23.6k) s/step=0.695 ent=1.363
+[moe4-densemode] step   4600 ce=1.1432 aux=0.12048 avg=1.2115 lr=9.48e-05 tok/s=23565 (23.6k) s/step=0.695 ent=1.3629
+[moe4-densemode] step   4650 ce=1.1415 aux=0.12048 avg=1.2110 lr=9.35e-05 tok/s=23568 (23.6k) s/step=0.695 ent=1.3625
+[moe4-densemode] step   4700 ce=1.1394 aux=0.12055 avg=1.2109 lr=9.23e-05 tok/s=23570 (23.6k) s/step=0.695 ent=1.3599
+[moe4-densemode] step   4750 ce=1.0006 aux=0.12050 avg=1.2102 lr=9.11e-05 tok/s=23572 (23.6k) s/step=0.695 ent=1.3616
+[moe4-densemode] step   4800 ce=1.0350 aux=0.12047 avg=1.2097 lr=8.99e-05 tok/s=23573 (23.6k) s/step=0.695 ent=1.3627
+[moe4-densemode] step   4850 ce=1.1783 aux=0.12043 avg=1.2094 lr=8.87e-05 tok/s=23575 (23.6k) s/step=0.695 ent=1.362
+[moe4-densemode] step   4900 ce=1.1620 aux=0.12057 avg=1.2093 lr=8.74e-05 tok/s=23577 (23.6k) s/step=0.695 ent=1.3605
+[moe4-densemode] step   4950 ce=1.1564 aux=0.12049 avg=1.2089 lr=8.62e-05 tok/s=23579 (23.6k) s/step=0.695 ent=1.3589
+[moe4-densemode]   EVAL step 5000 val_ce=1.1637 ppl=3.20
+[moe4-densemode]   saved out/moe4-densemode/latest.pt
+[moe4-densemode] step   5000 ce=1.0820 aux=0.12041 avg=1.2085 lr=8.50e-05 tok/s=23553 (23.6k) s/step=0.696 ent=1.3619
+[moe4-densemode] step   5050 ce=1.0420 aux=0.12048 avg=1.2077 lr=8.37e-05 tok/s=23555 (23.6k) s/step=0.696 ent=1.3614
+[moe4-densemode] step   5100 ce=1.1618 aux=0.12053 avg=1.2075 lr=8.25e-05 tok/s=23557 (23.6k) s/step=0.695 ent=1.3588
+[moe4-densemode] step   5150 ce=0.9907 aux=0.12046 avg=1.2068 lr=8.13e-05 tok/s=23559 (23.6k) s/step=0.695 ent=1.3609
+[moe4-densemode] step   5200 ce=1.1217 aux=0.12051 avg=1.2064 lr=8.00e-05 tok/s=23561 (23.6k) s/step=0.695 ent=1.3587
+[moe4-densemode] step   5250 ce=0.9923 aux=0.12053 avg=1.2061 lr=7.88e-05 tok/s=23563 (23.6k) s/step=0.695 ent=1.3586
+[moe4-densemode] step   5300 ce=1.2881 aux=0.12055 avg=1.2059 lr=7.76e-05 tok/s=23564 (23.6k) s/step=0.695 ent=1.3583
+[moe4-densemode] step   5350 ce=1.2403 aux=0.12053 avg=1.2055 lr=7.63e-05 tok/s=23565 (23.6k) s/step=0.695 ent=1.3579
+[moe4-densemode] step   5400 ce=1.3034 aux=0.12052 avg=1.2051 lr=7.51e-05 tok/s=23565 (23.6k) s/step=0.695 ent=1.3577
+[moe4-densemode] step   5450 ce=1.1125 aux=0.12065 avg=1.2043 lr=7.39e-05 tok/s=23567 (23.6k) s/step=0.695 ent=1.3574
+[moe4-densemode]   EVAL step 5500 val_ce=1.1563 ppl=3.18
+[moe4-densemode] step   5500 ce=1.1000 aux=0.12044 avg=1.2035 lr=7.27e-05 tok/s=23548 (23.5k) s/step=0.696 ent=1.3587
+[moe4-densemode] step   5550 ce=1.3198 aux=0.12046 avg=1.2030 lr=7.15e-05 tok/s=23550 (23.6k) s/step=0.696 ent=1.3584
+[moe4-densemode] step   5600 ce=1.1582 aux=0.12046 avg=1.2023 lr=7.02e-05 tok/s=23552 (23.6k) s/step=0.696 ent=1.3602
+[moe4-densemode] step   5650 ce=1.0927 aux=0.12050 avg=1.2017 lr=6.90e-05 tok/s=23554 (23.6k) s/step=0.696 ent=1.3572
+[moe4-densemode] step   5700 ce=1.1534 aux=0.12045 avg=1.2011 lr=6.78e-05 tok/s=23556 (23.6k) s/step=0.696 ent=1.3579
+[moe4-densemode] step   5750 ce=1.2487 aux=0.12056 avg=1.2005 lr=6.66e-05 tok/s=23558 (23.6k) s/step=0.695 ent=1.3568
+[moe4-densemode] step   5800 ce=0.9500 aux=0.12053 avg=1.2001 lr=6.54e-05 tok/s=23560 (23.6k) s/step=0.695 ent=1.3567
+[moe4-densemode] step   5850 ce=1.0571 aux=0.12051 avg=1.1997 lr=6.42e-05 tok/s=23561 (23.6k) s/step=0.695 ent=1.3555
+[moe4-densemode] step   5900 ce=1.0999 aux=0.12045 avg=1.1990 lr=6.31e-05 tok/s=23563 (23.6k) s/step=0.695 ent=1.3569
+[moe4-densemode] step   5950 ce=1.2570 aux=0.12044 avg=1.1986 lr=6.19e-05 tok/s=23565 (23.6k) s/step=0.695 ent=1.3567
+[moe4-densemode]   EVAL step 6000 val_ce=1.1464 ppl=3.15
+[moe4-densemode]   saved out/moe4-densemode/latest.pt
+[moe4-densemode] step   6000 ce=1.3327 aux=0.12052 avg=1.1980 lr=6.07e-05 tok/s=23543 (23.5k) s/step=0.696 ent=1.3546
+[moe4-densemode] step   6050 ce=1.1013 aux=0.12048 avg=1.1973 lr=5.95e-05 tok/s=23545 (23.5k) s/step=0.696 ent=1.3576
+[moe4-densemode] step   6100 ce=1.0845 aux=0.12059 avg=1.1968 lr=5.84e-05 tok/s=23546 (23.5k) s/step=0.696 ent=1.3549
+[moe4-densemode] step   6150 ce=1.0743 aux=0.12041 avg=1.1965 lr=5.72e-05 tok/s=23548 (23.5k) s/step=0.696 ent=1.3584
+[moe4-densemode] step   6200 ce=1.0606 aux=0.12046 avg=1.1962 lr=5.61e-05 tok/s=23549 (23.5k) s/step=0.696 ent=1.3562
+[moe4-densemode] step   6250 ce=1.0061 aux=0.12044 avg=1.1953 lr=5.50e-05 tok/s=23551 (23.6k) s/step=0.696 ent=1.3571
+[moe4-densemode] step   6300 ce=1.1103 aux=0.12048 avg=1.1950 lr=5.39e-05 tok/s=23552 (23.6k) s/step=0.696 ent=1.3558
+[moe4-densemode] step   6350 ce=1.0550 aux=0.12049 avg=1.1946 lr=5.27e-05 tok/s=23554 (23.6k) s/step=0.696 ent=1.3569
+[moe4-densemode] step   6400 ce=1.3461 aux=0.12069 avg=1.1941 lr=5.16e-05 tok/s=23556 (23.6k) s/step=0.696 ent=1.3503
+[moe4-densemode] step   6450 ce=1.1813 aux=0.12046 avg=1.1933 lr=5.05e-05 tok/s=23557 (23.6k) s/step=0.695 ent=1.3551
+[moe4-densemode]   EVAL step 6500 val_ce=1.1388 ppl=3.12
+[moe4-densemode] step   6500 ce=1.0733 aux=0.12049 avg=1.1930 lr=4.95e-05 tok/s=23542 (23.5k) s/step=0.696 ent=1.355
+[moe4-densemode] step   6550 ce=1.0809 aux=0.12046 avg=1.1923 lr=4.84e-05 tok/s=23543 (23.5k) s/step=0.696 ent=1.3539
+[moe4-densemode] step   6600 ce=1.0530 aux=0.12046 avg=1.1919 lr=4.73e-05 tok/s=23545 (23.5k) s/step=0.696 ent=1.357
+[moe4-densemode] step   6650 ce=1.1656 aux=0.12050 avg=1.1916 lr=4.63e-05 tok/s=23547 (23.5k) s/step=0.696 ent=1.3546
+[moe4-densemode] step   6700 ce=1.2233 aux=0.12061 avg=1.1912 lr=4.53e-05 tok/s=23548 (23.5k) s/step=0.696 ent=1.3517
+[moe4-densemode] step   6750 ce=1.2014 aux=0.12058 avg=1.1908 lr=4.42e-05 tok/s=23550 (23.6k) s/step=0.696 ent=1.3526
+[moe4-densemode] step   6800 ce=1.0585 aux=0.12041 avg=1.1902 lr=4.32e-05 tok/s=23551 (23.6k) s/step=0.696 ent=1.3548
+[moe4-densemode] step   6850 ce=0.9734 aux=0.12042 avg=1.1896 lr=4.22e-05 tok/s=23553 (23.6k) s/step=0.696 ent=1.3546
+[moe4-densemode] step   6900 ce=1.0066 aux=0.12056 avg=1.1890 lr=4.12e-05 tok/s=23554 (23.6k) s/step=0.696 ent=1.353
+[moe4-densemode] step   6950 ce=0.8694 aux=0.12043 avg=1.1885 lr=4.03e-05 tok/s=23556 (23.6k) s/step=0.696 ent=1.3556
+[moe4-densemode]   EVAL step 7000 val_ce=1.1318 ppl=3.10
+[moe4-densemode]   saved out/moe4-densemode/latest.pt
+[moe4-densemode] step   7000 ce=1.1469 aux=0.12052 avg=1.1877 lr=3.93e-05 tok/s=23537 (23.5k) s/step=0.696 ent=1.3526
+[moe4-densemode] step   7050 ce=1.0845 aux=0.12045 avg=1.1873 lr=3.84e-05 tok/s=23539 (23.5k) s/step=0.696 ent=1.3537
+[moe4-densemode] step   7100 ce=1.1703 aux=0.12057 avg=1.1869 lr=3.75e-05 tok/s=23541 (23.5k) s/step=0.696 ent=1.3521
+[moe4-densemode] step   7150 ce=1.0708 aux=0.12053 avg=1.1866 lr=3.66e-05 tok/s=23542 (23.5k) s/step=0.696 ent=1.355
+[moe4-densemode] step   7200 ce=1.2228 aux=0.12043 avg=1.1859 lr=3.56e-05 tok/s=23544 (23.5k) s/step=0.696 ent=1.3552
+[moe4-densemode] step   7250 ce=1.1937 aux=0.12043 avg=1.1857 lr=3.48e-05 tok/s=23545 (23.5k) s/step=0.696 ent=1.3541
+[moe4-densemode] step   7300 ce=1.1159 aux=0.12047 avg=1.1853 lr=3.39e-05 tok/s=23547 (23.5k) s/step=0.696 ent=1.3544
+[moe4-densemode] step   7350 ce=0.9994 aux=0.12042 avg=1.1845 lr=3.31e-05 tok/s=23548 (23.5k) s/step=0.696 ent=1.3551
+[moe4-densemode] step   7400 ce=1.5891 aux=0.12071 avg=1.1839 lr=3.22e-05 tok/s=23549 (23.5k) s/step=0.696 ent=1.3517
+[moe4-densemode] step   7450 ce=1.1060 aux=0.12055 avg=1.1835 lr=3.14e-05 tok/s=23551 (23.6k) s/step=0.696 ent=1.3482
+[moe4-densemode]   EVAL step 7500 val_ce=1.1260 ppl=3.08
+[moe4-densemode] step   7500 ce=1.2916 aux=0.12058 avg=1.1832 lr=3.06e-05 tok/s=23537 (23.5k) s/step=0.696 ent=1.3491
+[moe4-densemode] step   7550 ce=1.1666 aux=0.12045 avg=1.1826 lr=2.98e-05 tok/s=23539 (23.5k) s/step=0.696 ent=1.3513
+[moe4-densemode] step   7600 ce=0.9531 aux=0.12050 avg=1.1822 lr=2.91e-05 tok/s=23540 (23.5k) s/step=0.696 ent=1.3525
+[moe4-densemode] step   7650 ce=1.1851 aux=0.12049 avg=1.1817 lr=2.83e-05 tok/s=23542 (23.5k) s/step=0.696 ent=1.3505
+[moe4-densemode] step   7700 ce=0.9000 aux=0.12050 avg=1.1813 lr=2.76e-05 tok/s=23543 (23.5k) s/step=0.696 ent=1.3528
+[moe4-densemode] step   7750 ce=1.0429 aux=0.12050 avg=1.1808 lr=2.69e-05 tok/s=23544 (23.5k) s/step=0.696 ent=1.351
+[moe4-densemode] step   7800 ce=1.0179 aux=0.12044 avg=1.1803 lr=2.62e-05 tok/s=23546 (23.5k) s/step=0.696 ent=1.3533
+[moe4-densemode] step   7850 ce=1.1121 aux=0.12051 avg=1.1798 lr=2.55e-05 tok/s=23547 (23.5k) s/step=0.696 ent=1.3495
+[moe4-densemode] step   7900 ce=1.1779 aux=0.12047 avg=1.1794 lr=2.49e-05 tok/s=23549 (23.5k) s/step=0.696 ent=1.3485
+[moe4-densemode] step   7950 ce=0.9765 aux=0.12057 avg=1.1787 lr=2.42e-05 tok/s=23550 (23.6k) s/step=0.696 ent=1.3511
+[moe4-densemode]   EVAL step 8000 val_ce=1.1219 ppl=3.07
+[moe4-densemode]   saved out/moe4-densemode/latest.pt
+[moe4-densemode] step   8000 ce=1.0052 aux=0.12043 avg=1.1783 lr=2.36e-05 tok/s=23534 (23.5k) s/step=0.696 ent=1.3522
+[moe4-densemode] step   8050 ce=1.1027 aux=0.12051 avg=1.1778 lr=2.30e-05 tok/s=23535 (23.5k) s/step=0.696 ent=1.3493
+[moe4-densemode] step   8100 ce=0.9201 aux=0.12048 avg=1.1772 lr=2.25e-05 tok/s=23536 (23.5k) s/step=0.696 ent=1.351
+[moe4-densemode] step   8150 ce=1.1705 aux=0.12059 avg=1.1771 lr=2.19e-05 tok/s=23538 (23.5k) s/step=0.696 ent=1.3475
+[moe4-densemode] step   8200 ce=1.1274 aux=0.12046 avg=1.1765 lr=2.14e-05 tok/s=23539 (23.5k) s/step=0.696 ent=1.3508
+[moe4-densemode] step   8250 ce=1.1170 aux=0.12063 avg=1.1760 lr=2.09e-05 tok/s=23540 (23.5k) s/step=0.696 ent=1.3464
+[moe4-densemode] step   8300 ce=0.8534 aux=0.12050 avg=1.1755 lr=2.04e-05 tok/s=23542 (23.5k) s/step=0.696 ent=1.3502
+[moe4-densemode] step   8350 ce=1.2246 aux=0.12046 avg=1.1750 lr=1.99e-05 tok/s=23543 (23.5k) s/step=0.696 ent=1.3492
+[moe4-densemode] step   8400 ce=0.9906 aux=0.12061 avg=1.1746 lr=1.94e-05 tok/s=23544 (23.5k) s/step=0.696 ent=1.348
+[moe4-densemode] step   8450 ce=1.0299 aux=0.12057 avg=1.1742 lr=1.90e-05 tok/s=23546 (23.5k) s/step=0.696 ent=1.348
+[moe4-densemode]   EVAL step 8500 val_ce=1.1165 ppl=3.05
+[moe4-densemode] step   8500 ce=1.1104 aux=0.12045 avg=1.1738 lr=1.86e-05 tok/s=23534 (23.5k) s/step=0.696 ent=1.3495
+[moe4-densemode] step   8550 ce=1.0634 aux=0.12059 avg=1.1732 lr=1.82e-05 tok/s=23535 (23.5k) s/step=0.696 ent=1.3482
+[moe4-densemode] step   8600 ce=1.1428 aux=0.12049 avg=1.1729 lr=1.79e-05 tok/s=23537 (23.5k) s/step=0.696 ent=1.3503
+[moe4-densemode] step   8650 ce=0.9732 aux=0.12047 avg=1.1723 lr=1.75e-05 tok/s=23538 (23.5k) s/step=0.696 ent=1.3506
+[moe4-densemode] step   8700 ce=1.2248 aux=0.12067 avg=1.1718 lr=1.72e-05 tok/s=23539 (23.5k) s/step=0.696 ent=1.3455
+[moe4-densemode] step   8750 ce=1.0329 aux=0.12042 avg=1.1713 lr=1.69e-05 tok/s=23540 (23.5k) s/step=0.696 ent=1.353
+[moe4-densemode] step   8800 ce=1.0627 aux=0.12045 avg=1.1711 lr=1.66e-05 tok/s=23541 (23.5k) s/step=0.696 ent=1.3487
+[moe4-densemode] step   8850 ce=1.0561 aux=0.12046 avg=1.1707 lr=1.64e-05 tok/s=23543 (23.5k) s/step=0.696 ent=1.3496
+[moe4-densemode] step   8900 ce=1.0793 aux=0.12050 avg=1.1703 lr=1.61e-05 tok/s=23544 (23.5k) s/step=0.696 ent=1.3483
+[moe4-densemode] step   8950 ce=0.9787 aux=0.12047 avg=1.1698 lr=1.59e-05 tok/s=23545 (23.5k) s/step=0.696 ent=1.3485
+[moe4-densemode]   EVAL step 9000 val_ce=1.1138 ppl=3.05
+[moe4-densemode]   saved out/moe4-densemode/latest.pt
+[moe4-densemode] step   9000 ce=1.0881 aux=0.12054 avg=1.1694 lr=1.57e-05 tok/s=23530 (23.5k) s/step=0.696 ent=1.3479
+[moe4-densemode] step   9050 ce=0.9735 aux=0.12039 avg=1.1689 lr=1.55e-05 tok/s=23532 (23.5k) s/step=0.696 ent=1.3502
+[moe4-densemode] step   9100 ce=1.0391 aux=0.12063 avg=1.1683 lr=1.54e-05 tok/s=23533 (23.5k) s/step=0.696 ent=1.346
+[moe4-densemode] step   9150 ce=1.0462 aux=0.12046 avg=1.1678 lr=1.53e-05 tok/s=23534 (23.5k) s/step=0.696 ent=1.3476
+[moe4-densemode] step   9200 ce=0.9812 aux=0.12044 avg=1.1673 lr=1.52e-05 tok/s=23535 (23.5k) s/step=0.696 ent=1.35
+[moe4-densemode] step   9250 ce=0.9601 aux=0.12051 avg=1.1669 lr=1.51e-05 tok/s=23536 (23.5k) s/step=0.696 ent=1.3489
+[moe4-densemode] step   9300 ce=1.1014 aux=0.12057 avg=1.1664 lr=1.50e-05 tok/s=23537 (23.5k) s/step=0.696 ent=1.3463
+[moe4-densemode] step   9350 ce=0.8346 aux=0.12051 avg=1.1661 lr=1.50e-05 tok/s=23539 (23.5k) s/step=0.696 ent=1.3488
+[moe4-densemode] step   9399 ce=0.9426 aux=0.12048 avg=1.1656 lr=1.50e-05 tok/s=23540 (23.5k) s/step=0.696 ent=1.349
+[job moe4-densemode] xong: steps=9400 last_ce=0.9426 best_ppl=3.0458093925065124 peak_vram=4055 MiB
+===== [run_job] attempt 1 exit=0 step -1 -> 9400  2026-11-28 23:21:06 =====
+[run_job] exit=0 → job chạy xong
+[run_job] moe4-densemode HOÀN THÀNH ở step=9400
