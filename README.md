@@ -104,7 +104,8 @@ scripts/                 run_job.sh (watchdog) · eval_all.sh · status.sh
   **cache-off ≡ cache-on từng token** và **`dense_copy` sang MoE4 logits không đổi**.
 - Profiling dùng **median-of-5, warmup-2**; VRAM lấy từ `torch.cuda.max_memory_allocated`.
 - Bảng in ra `.md` **kèm `.jsonl`** để dựng lại chính xác từng dòng.
-- `KE_HOACH.md` §10 ghi lại mọi sai lệch/tình huống phát hiện được khi chạy thật.
+- **`results/`** trong repo chứa chính xác các bảng `.md`/`.jsonl` + `cases.md` + log train của 5 job
+  mà báo cáo trích dẫn — người chấm đối chiếu từng con số mà không cần GPU (4 MB, commit sẵn).
 
 ## 8. Limitations (phải đọc trước khi diễn giải số)
 
