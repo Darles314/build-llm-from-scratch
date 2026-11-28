@@ -1,0 +1,9 @@
+[eval] out/needle/latest.pt: step=15000 block=2048 params=38,418,432 dtype=float32 Moe=không
+=== NIAH sau lượng hóa trên out/needle/latest.pt (device=cpu) ===
+  đã hiệu chuẩn act_scale cho int8_static
+  none           NIAH@2048 = 5/5
+  int8_dynamic   NIAH@2048 = 5/5
+  int8_static    NIAH@2048 = 5/5
+  fp8_static     NIAH@2048 = 5/5
+-> out/quant_niah_needle.json
+[{'mode': 'none', 'niah_correct': 5, 'niah_total': 5}, {'mode': 'int8_dynamic', 'niah_correct': 5, 'niah_total': 5}, {'mode': 'int8_static', 'niah_correct': 5, 'niah_total': 5}, {'mode': 'fp8_static', 'niah_correct': 5, 'niah_total': 5}]

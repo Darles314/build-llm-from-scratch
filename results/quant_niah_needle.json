@@ -1,0 +1,22 @@
+[
+  {
+    "mode": "none",
+    "niah_correct": 5,
+    "niah_total": 5
+  },
+  {
+    "mode": "int8_dynamic",
+    "niah_correct": 5,
+    "niah_total": 5
+  },
+  {
+    "mode": "int8_static",
+    "niah_correct": 5,
+    "niah_total": 5
+  },
+  {
+    "mode": "fp8_static",
+    "niah_correct": 5,
+    "niah_total": 5
+  }
+]
