@@ -1,0 +1,28 @@
+# môi trường / artifact nặng — KHÔNG bao giờ commit
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+*.py[cod]
+wandb/
+runs/
+
+# toàn bộ trọng số + dữ liệu memmap + log thô (15 GB) — hướng dẫn tái tạo ở README §1–2
+out/
+*.pt
+*.bin
+*.npy
+*.safetensors
+*.log
+
+# file Word sinh tự động từ .md (bản nộp thì đổi tên theo học kỳ)
+*.docx
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# ...ngoại lệ: bảng số liệu + log huấn luyện ĐÃ ĐO thật, commit để người chấm kiểm chứng
+# được từng con số mà không cần GPU (README §3 trỏ vào đây)
+!results/**

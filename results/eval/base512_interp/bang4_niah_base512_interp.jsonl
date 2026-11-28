@@ -1,0 +1,300 @@
+{"length": 512, "depth": 0.1, "sample": 0, "correct": false, "pred": "A A S S S S S S S S S S", "answer": "two three four zero one four", "n_tokens": 494, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 1, "correct": false, "pred": "\" \" \" \" \" was a \" different \" and \"", "answer": "four eight nine zero seven eight", "n_tokens": 501, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 2, "correct": false, "pred": "\" \" \" \" \" \" \" and \" \" \" \"", "answer": "five four two eight six eight", "n_tokens": 499, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 3, "correct": false, "pred": "\" \" \" \" \" she was asked \" \" \" and", "answer": "four three six seven two zero", "n_tokens": 478, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 4, "correct": false, "pred": "The P Per P P P P P S S S", "answer": "eight nine two nine seven seven", "n_tokens": 485, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 5, "correct": false, "pred": "A A A A 3 3 year year year old old old", "answer": "eight three nine three seven one", "n_tokens": 480, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 6, "correct": false, "pred": "He A A A and 3 3 year year year old old", "answer": "seven one four five five nine", "n_tokens": 495, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 7, "correct": false, "pred": "\" \" \" \" he was \" the \" in \" and", "answer": "eight two one nine seven three", "n_tokens": 485, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 8, "correct": false, "pred": "It \"I A A Sit Sa S S S S", "answer": "six six three five two nine", "n_tokens": 457, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 9, "correct": false, "pred": "He He He was was the a a brave little bit scared", "answer": "three eight three five four two", "n_tokens": 484, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 10, "correct": false, "pred": "He He Sa was S S S S S S S", "answer": "seven six five zero nine two", "n_tokens": 480, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 11, "correct": false, "pred": "= = = = = = = = = = =", "answer": "five two four nine zero five", "n_tokens": 468, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 12, "correct": false, "pred": "P P P P P P P S S S S S", "answer": "eight one eight seven eight nine", "n_tokens": 494, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 13, "correct": false, "pred": "The SA SA S S S S S S S S", "answer": "eight five three zero four seven", "n_tokens": 477, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 14, "correct": false, "pred": "She A A 's \"Sa Sa S S S S", "answer": "one five eight eight six one", "n_tokens": 484, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 15, "correct": false, "pred": "Tom Anna was was always a a very very brave brave little", "answer": "two six seven four nine three", "n_tokens": 498, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 16, "correct": false, "pred": "= = = = = = = = = = =", "answer": "seven eight four seven zero six", "n_tokens": 493, "needle_index": 1}
+{"length": 512, "depth": 0.1, "sample": 17, "correct": false, "pred": "\" \" \" \" \" was a a friend friend \" \"", "answer": "three two five five three nine", "n_tokens": 498, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 18, "correct": false, "pred": "\" \" \" \" Mommy and and Jack 's three 3", "answer": "six three six nine three four", "n_tokens": 499, "needle_index": 2}
+{"length": 512, "depth": 0.1, "sample": 19, "correct": false, "pred": "\" \" \" \" \" \" and \" \" \" \" \"", "answer": "three one seven one six five", "n_tokens": 490, "needle_index": 2}
+{"length": 512, "depth": 0.3, "sample": 0, "correct": false, "pred": "\" \" \" \" \" is \" in the \" \" \"", "answer": "seven four three one eight zero", "n_tokens": 500, "needle_index": 6}
+{"length": 512, "depth": 0.3, "sample": 1, "correct": false, "pred": "Tom A A and the snore one of of A B", "answer": "four nine two two zero six", "n_tokens": 488, "needle_index": 6}
+{"length": 512, "depth": 0.3, "sample": 2, "correct": false, "pred": "\" \" \" \" \" was in a a small voice \"", "answer": "six eight six three nine three", "n_tokens": 489, "needle_index": 5}
+{"length": 512, "depth": 0.3, "sample": 3, "correct": false, "pred": "\" \" \" \" \" was a \" \" \" and \"", "answer": "eight eight three three zero six", "n_tokens": 494, "needle_index": 7}
+{"length": 512, "depth": 0.3, "sample": 4, "correct": false, "pred": "\" A A A \" \" was in the the first first", "answer": "one seven two nine seven two", "n_tokens": 495, "needle_index": 6}
+{"length": 512, "depth": 0.3, "sample": 5, "correct": false, "pred": "It It \" \" The The world world is \" \" in", "answer": "five one one three six nine", "n_tokens": 485, "needle_index": 6}
+{"length": 512, "depth": 0.3, "sample": 6, "correct": false, "pred": "It The Fre Fre P P S S S S S", "answer": "seven eight eight six nine nine", "n_tokens": 498, "needle_index": 6}
+{"length": 512, "depth": 0.3, "sample": 7, "correct": false, "pred": "\" \" \" \" was \" and \" \" \" \" and", "answer": "five one zero two zero three", "n_tokens": 501, "needle_index": 5}
+{"length": 512, "depth": 0.3, "sample": 8, "correct": false, "pred": "Ben and and he Lily was had Ben a a has new", "answer": "six four zero seven three zero", "n_tokens": 498, "needle_index": 6}
+{"length": 512, "depth": 0.3, "sample": 9, "correct": false, "pred": "He He He was was a a very very good excited little", "answer": "seven six four nine one eight", "n_tokens": 495, "needle_index": 5}
+{"length": 512, "depth": 0.3, "sample": 10, "correct": false, "pred": "The Sa Sa S S S S S S S S", "answer": "seven two zero seven six five", "n_tokens": 488, "needle_index": 6}
+{"length": 512, "depth": 0.3, "sample": 11, "correct": false, "pred": "It The Fream P P P S S S S S", "answer": "eight four seven one seven three", "n_tokens": 481, "needle_index": 6}
+{"length": 512, "depth": 0.3, "sample": 12, "correct": false, "pred": "= = = = = = = = = = = =", "answer": "six eight five four four seven", "n_tokens": 492, "needle_index": 6}
+{"length": 512, "depth": 0.3, "sample": 13, "correct": false, "pred": "It It \" \" is \" \" and \" \" \" was", "answer": "seven eight three five four seven", "n_tokens": 498, "needle_index": 5}
+{"length": 512, "depth": 0.3, "sample": 14, "correct": false, "pred": "A S S S S S S S S S S S", "answer": "two six four zero five four", "n_tokens": 482, "needle_index": 6}
+{"length": 512, "depth": 0.3, "sample": 15, "correct": false, "pred": "It A A 's \" \" \" \" and \" \"", "answer": "three three nine six nine nine", "n_tokens": 485, "needle_index": 7}
+{"length": 512, "depth": 0.3, "sample": 16, "correct": false, "pred": "\"I \" \" \" \" \" \" and \" \" \"", "answer": "two four one zero seven five", "n_tokens": 488, "needle_index": 5}
+{"length": 512, "depth": 0.3, "sample": 17, "correct": false, "pred": "\"I \" \" \" \" was and \" \" \" she", "answer": "three nine seven six seven eight", "n_tokens": 476, "needle_index": 6}
+{"length": 512, "depth": 0.3, "sample": 18, "correct": false, "pred": "It It 's \" \" \" said \" \" \" and", "answer": "five zero zero five four eight", "n_tokens": 467, "needle_index": 6}
+{"length": 512, "depth": 0.3, "sample": 19, "correct": false, "pred": "A Sa Sa S S S S S S S S", "answer": "nine zero three two six one", "n_tokens": 479, "needle_index": 6}
+{"length": 512, "depth": 0.5, "sample": 0, "correct": false, "pred": "It It A 's 's a a \" \" and \"", "answer": "five one one eight one two", "n_tokens": 496, "needle_index": 10}
+{"length": 512, "depth": 0.5, "sample": 1, "correct": false, "pred": "\" \" \" \" Mia \" asked \" \" \" \" \"", "answer": "four nine zero zero four zero", "n_tokens": 498, "needle_index": 9}
+{"length": 512, "depth": 0.5, "sample": 2, "correct": false, "pred": "It Sa Sa S S S S S S S S", "answer": "one nine zero six seven seven", "n_tokens": 488, "needle_index": 10}
+{"length": 512, "depth": 0.5, "sample": 3, "correct": false, "pred": "\" \" \" \" \" \" and to \" \" \" \"", "answer": "four nine one two zero five", "n_tokens": 485, "needle_index": 9}
+{"length": 512, "depth": 0.5, "sample": 4, "correct": false, "pred": "Lily and was the the sun sky is is warm shining bright", "answer": "seven zero seven two nine zero", "n_tokens": 490, "needle_index": 10}
+{"length": 512, "depth": 0.5, "sample": 5, "correct": false, "pred": "\" \" \" \" \" and \" \" \" \" and \"", "answer": "three zero seven eight three four", "n_tokens": 496, "needle_index": 8}
+{"length": 512, "depth": 0.5, "sample": 6, "correct": false, "pred": "\" \" \" \" \" and the \" \" \" \" ,", "answer": "three six three seven four eight", "n_tokens": 492, "needle_index": 10}
+{"length": 512, "depth": 0.5, "sample": 7, "correct": false, "pred": "Lily Ca Ca Ca C C C C C C", "answer": "two one six one four six", "n_tokens": 494, "needle_index": 8}
+{"length": 512, "depth": 0.5, "sample": 8, "correct": false, "pred": "The F Fre P P P P P S S S", "answer": "seven one six zero four three", "n_tokens": 494, "needle_index": 10}
+{"length": 512, "depth": 0.5, "sample": 9, "correct": false, "pred": "F P P P P P P S S S S S", "answer": "six two two zero eight seven", "n_tokens": 503, "needle_index": 10}
+{"length": 512, "depth": 0.5, "sample": 10, "correct": false, "pred": "It \" \" \" Max 's ' A A A \"", "answer": "six two nine four nine nine", "n_tokens": 502, "needle_index": 10}
+{"length": 512, "depth": 0.5, "sample": 11, "correct": false, "pred": "He \"I A A 's Sit A A A A", "answer": "seven five seven six three four", "n_tokens": 482, "needle_index": 10}
+{"length": 512, "depth": 0.5, "sample": 12, "correct": false, "pred": "The P Per P S S S S S S S", "answer": "three one two two eight zero", "n_tokens": 484, "needle_index": 9}
+{"length": 512, "depth": 0.5, "sample": 13, "correct": false, "pred": "A A A Sa S S A A A A S", "answer": "one zero eight six nine five", "n_tokens": 490, "needle_index": 10}
+{"length": 512, "depth": 0.5, "sample": 14, "correct": false, "pred": "\"I \" \" \" \" and \" \" \" \" \"", "answer": "six nine eight four seven three", "n_tokens": 484, "needle_index": 8}
+{"length": 512, "depth": 0.5, "sample": 15, "correct": false, "pred": "It Sa S S S S S S S S S", "answer": "six five three three three one", "n_tokens": 504, "needle_index": 10}
+{"length": 512, "depth": 0.5, "sample": 16, "correct": false, "pred": "SA S S S S S S S S S S", "answer": "eight two seven three four one", "n_tokens": 494, "needle_index": 10}
+{"length": 512, "depth": 0.5, "sample": 17, "correct": false, "pred": "\" \" \" \" \" \" and the \" \" \" \"", "answer": "three three six two two three", "n_tokens": 503, "needle_index": 9}
+{"length": 512, "depth": 0.5, "sample": 18, "correct": false, "pred": "Her Her Mom and dad was said that it it was was", "answer": "one four zero nine five three", "n_tokens": 472, "needle_index": 8}
+{"length": 512, "depth": 0.5, "sample": 19, "correct": false, "pred": "\" \" \" \" \" was a \" \" \" and \"", "answer": "four eight four four zero five", "n_tokens": 502, "needle_index": 8}
+{"length": 512, "depth": 0.7, "sample": 0, "correct": false, "pred": "\" \" \" \" \" \" \" and \" \" \" \"", "answer": "one four one two eight eight", "n_tokens": 493, "needle_index": 15}
+{"length": 512, "depth": 0.7, "sample": 1, "correct": false, "pred": "It It It 's means the the best best way to", "answer": "five five four nine seven zero", "n_tokens": 480, "needle_index": 15}
+{"length": 512, "depth": 0.7, "sample": 2, "correct": false, "pred": "He He Ca Ca Ca C C C C C", "answer": "two zero six nine nine two", "n_tokens": 474, "needle_index": 13}
+{"length": 512, "depth": 0.7, "sample": 3, "correct": false, "pred": "The The Sa Sa S S S S S S S", "answer": "nine eight eight six six one", "n_tokens": 503, "needle_index": 13}
+{"length": 512, "depth": 0.7, "sample": 4, "correct": false, "pred": "\" \" \" \" Lily A A A \" \" , \"", "answer": "six four seven eight three nine", "n_tokens": 491, "needle_index": 14}
+{"length": 512, "depth": 0.7, "sample": 5, "correct": false, "pred": "\" \" \" \" The one boy girl in in A the", "answer": "two seven four three seven three", "n_tokens": 504, "needle_index": 10}
+{"length": 512, "depth": 0.7, "sample": 6, "correct": false, "pred": "It = = = = = = = = = = \nOne", "answer": "two nine six two seven five", "n_tokens": 491, "needle_index": 13}
+{"length": 512, "depth": 0.7, "sample": 7, "correct": false, "pred": "\" \" \" \" \" was \" \" in a \" \"", "answer": "five zero three five five eight", "n_tokens": 503, "needle_index": 11}
+{"length": 512, "depth": 0.7, "sample": 8, "correct": false, "pred": "A A A A 3 3 year year year old old old", "answer": "two one seven two five three", "n_tokens": 499, "needle_index": 11}
+{"length": 512, "depth": 0.7, "sample": 9, "correct": false, "pred": "\" \" \" The \" is bear \" \" \" \" and", "answer": "three two two one nine four", "n_tokens": 491, "needle_index": 16}
+{"length": 512, "depth": 0.7, "sample": 10, "correct": false, "pred": "\" \" \" \" was \" her a friend A \" \"", "answer": "six zero five six four four", "n_tokens": 497, "needle_index": 14}
+{"length": 512, "depth": 0.7, "sample": 11, "correct": false, "pred": "\" \" \" \" \" was \" a \" \" \" and", "answer": "five zero one one six two", "n_tokens": 485, "needle_index": 15}
+{"length": 512, "depth": 0.7, "sample": 12, "correct": false, "pred": "It It 's 's a a \" \" \" and he", "answer": "one two nine six eight three", "n_tokens": 499, "needle_index": 13}
+{"length": 512, "depth": 0.7, "sample": 13, "correct": false, "pred": "\" \" \" Dad \" said \" \" and \" \" \"", "answer": "two zero one nine four nine", "n_tokens": 461, "needle_index": 13}
+{"length": 512, "depth": 0.7, "sample": 14, "correct": false, "pred": "\" \" \" \" \" \" was to a the \" \"", "answer": "four four eight four three zero", "n_tokens": 494, "needle_index": 15}
+{"length": 512, "depth": 0.7, "sample": 15, "correct": false, "pred": "She Lily Ca was was the the one first to to", "answer": "eight four five five nine six", "n_tokens": 489, "needle_index": 13}
+{"length": 512, "depth": 0.7, "sample": 16, "correct": false, "pred": "\"Sa Sa SA S S S S S S S", "answer": "six one six seven six zero", "n_tokens": 467, "needle_index": 12}
+{"length": 512, "depth": 0.7, "sample": 17, "correct": false, "pred": "It It \" \" \" \" \" \" was \" \" \"", "answer": "seven six seven four eight zero", "n_tokens": 469, "needle_index": 14}
+{"length": 512, "depth": 0.7, "sample": 18, "correct": false, "pred": "\"A \" \" \" \" is \" \" on a the", "answer": "five seven three eight nine three", "n_tokens": 495, "needle_index": 14}
+{"length": 512, "depth": 0.7, "sample": 19, "correct": false, "pred": "\" \" \" \" \" \" and \" \" \" \" \"", "answer": "nine four zero two nine seven", "n_tokens": 501, "needle_index": 15}
+{"length": 512, "depth": 0.9, "sample": 0, "correct": false, "pred": "S S S S S S S S S S S S", "answer": "four seven four zero nine nine", "n_tokens": 483, "needle_index": 20}
+{"length": 512, "depth": 0.9, "sample": 1, "correct": false, "pred": "\" \" \" \" \" \" \" \" \" \" \" \"", "answer": "four six five two six five", "n_tokens": 502, "needle_index": 17}
+{"length": 512, "depth": 0.9, "sample": 2, "correct": false, "pred": "A A A A S A A A A A S A", "answer": "eight two nine six one zero", "n_tokens": 480, "needle_index": 14}
+{"length": 512, "depth": 0.9, "sample": 3, "correct": false, "pred": "= = = = \n = = = = = = \n =", "answer": "two one nine eight five six", "n_tokens": 500, "needle_index": 18}
+{"length": 512, "depth": 0.9, "sample": 4, "correct": false, "pred": "Lily = = = = = = \nOne = = = =", "answer": "two eight nine five nine nine", "n_tokens": 467, "needle_index": 16}
+{"length": 512, "depth": 0.9, "sample": 5, "correct": false, "pred": "\" \" \" \" \" \" \" was \" \" \" \"", "answer": "seven nine four six two six", "n_tokens": 458, "needle_index": 20}
+{"length": 512, "depth": 0.9, "sample": 6, "correct": false, "pred": "It Sa Sa S S S S S S S S", "answer": "two three three two five five", "n_tokens": 490, "needle_index": 19}
+{"length": 512, "depth": 0.9, "sample": 7, "correct": false, "pred": "She She A is is the the in first one to to", "answer": "one three one zero one six", "n_tokens": 503, "needle_index": 17}
+{"length": 512, "depth": 0.9, "sample": 8, "correct": false, "pred": "It It 's 's a a \" special \" and that", "answer": "six eight seven seven zero four", "n_tokens": 487, "needle_index": 19}
+{"length": 512, "depth": 0.9, "sample": 9, "correct": false, "pred": "SA S S S S S S S S S S", "answer": "seven one one five two nine", "n_tokens": 470, "needle_index": 21}
+{"length": 512, "depth": 0.9, "sample": 10, "correct": false, "pred": "\" \" \" Lily I and the Sit Sit 's", "answer": "two six two nine one five", "n_tokens": 476, "needle_index": 19}
+{"length": 512, "depth": 0.9, "sample": 11, "correct": false, "pred": "\" \" \" \" Max A A A \" \" and \"", "answer": "one six two six seven three", "n_tokens": 499, "needle_index": 17}
+{"length": 512, "depth": 0.9, "sample": 12, "correct": false, "pred": "It It It is means a the the best one way of", "answer": "seven zero eight zero seven four", "n_tokens": 488, "needle_index": 20}
+{"length": 512, "depth": 0.9, "sample": 13, "correct": false, "pred": "\" \" \" \" \" was in a the \" \" \"", "answer": "nine two zero eight three four", "n_tokens": 474, "needle_index": 15}
+{"length": 512, "depth": 0.9, "sample": 14, "correct": false, "pred": "\" \" \" \" \" \" \" \" and \" \" \"", "answer": "three zero six one six zero", "n_tokens": 465, "needle_index": 19}
+{"length": 512, "depth": 0.9, "sample": 15, "correct": false, "pred": "\"I \" \" Tom Mommy is is the the best most", "answer": "eight two five zero six nine", "n_tokens": 495, "needle_index": 20}
+{"length": 512, "depth": 0.9, "sample": 16, "correct": false, "pred": "\" \" \" \" \" \" was \" \" in a \"", "answer": "nine five one zero five zero", "n_tokens": 499, "needle_index": 20}
+{"length": 512, "depth": 0.9, "sample": 17, "correct": false, "pred": "Ss S S S S S S S S S S", "answer": "nine two seven five three nine", "n_tokens": 495, "needle_index": 16}
+{"length": 512, "depth": 0.9, "sample": 18, "correct": false, "pred": "= = = = = = = = = = = =", "answer": "two eight eight eight two seven", "n_tokens": 486, "needle_index": 17}
+{"length": 512, "depth": 0.9, "sample": 19, "correct": false, "pred": "\" \" It It \" is \" \" \" and \" \"", "answer": "nine three seven two six four", "n_tokens": 498, "needle_index": 18}
+{"length": 1024, "depth": 0.1, "sample": 0, "correct": false, "pred": "It It It means means you to always have be a a", "answer": "four zero two two nine zero", "n_tokens": 1007, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 1, "correct": false, "pred": "It It 's 's a \" \" and \" \" \"", "answer": "eight two four four three two", "n_tokens": 994, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 2, "correct": false, "pred": "Tom and and the A A cat cat was in a a", "answer": "four two zero three one zero", "n_tokens": 1016, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 3, "correct": false, "pred": "\" \" \" \" \" was in her a mom mom and", "answer": "four zero five four five eight", "n_tokens": 994, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 4, "correct": false, "pred": "A Sa S S S S S S S S S", "answer": "three seven two nine six seven", "n_tokens": 1006, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 5, "correct": false, "pred": "\" \" \" \" \" was \" \" in the \" cat", "answer": "seven three zero five two two", "n_tokens": 994, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 6, "correct": false, "pred": "A A A A small small mouse mouse mouse was named lived", "answer": "one four zero nine nine seven", "n_tokens": 998, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 7, "correct": false, "pred": "Sa S S S S S S S S S S", "answer": "five five nine six two five", "n_tokens": 1003, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 8, "correct": false, "pred": "Sa S S S S S S S S S S", "answer": "eight seven one five one six", "n_tokens": 1005, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 9, "correct": false, "pred": "\"I It A 's 's \" \" in in the", "answer": "three six eight seven zero nine", "n_tokens": 976, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 10, "correct": false, "pred": "He A A A s small small mouse mouse mouse was was", "answer": "six seven nine two eight six", "n_tokens": 1014, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 11, "correct": false, "pred": "= = = = = = = = = = = =", "answer": "nine five nine eight eight nine", "n_tokens": 1010, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 12, "correct": false, "pred": "It ' ' 's \" \" \" \" and \" \"", "answer": "six two six three eight nine", "n_tokens": 1009, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 13, "correct": false, "pred": "\" \" \" \" \" and \" \" \" \" \" ,", "answer": "two two zero nine two six", "n_tokens": 1012, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 14, "correct": false, "pred": "It It 's 's a a a special special gift gift", "answer": "six two nine nine six four", "n_tokens": 1003, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 15, "correct": false, "pred": "\" It It \" means \" \" \" to her always love", "answer": "five six eight nine eight eight", "n_tokens": 1014, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 16, "correct": false, "pred": "\" \" \" \" \" her and dad always asks \" \"", "answer": "eight four one two eight five", "n_tokens": 991, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 17, "correct": false, "pred": "He \"I The Sa Sit S S S S S", "answer": "eight five seven three two zero", "n_tokens": 991, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 18, "correct": false, "pred": "\" \" \" \" \" was in a a special special way", "answer": "six two six one nine seven", "n_tokens": 1003, "needle_index": 4}
+{"length": 1024, "depth": 0.1, "sample": 19, "correct": false, "pred": "It F F P P P P P P S S S", "answer": "nine one zero three five nine", "n_tokens": 990, "needle_index": 4}
+{"length": 1024, "depth": 0.3, "sample": 0, "correct": false, "pred": "\" \" \" \" \" \" was \" \" \" \" and", "answer": "four eight five four zero one", "n_tokens": 984, "needle_index": 12}
+{"length": 1024, "depth": 0.3, "sample": 1, "correct": false, "pred": "\" \" \" \" is means \" \" \" \" and \"", "answer": "nine five five five zero two", "n_tokens": 1004, "needle_index": 13}
+{"length": 1024, "depth": 0.3, "sample": 2, "correct": false, "pred": "It It 's 's a a a special special day day", "answer": "one zero five two seven zero", "n_tokens": 1000, "needle_index": 11}
+{"length": 1024, "depth": 0.3, "sample": 3, "correct": false, "pred": "\" \" \" \" \" \" was \" \" \" \" \"", "answer": "three two two zero seven one", "n_tokens": 1003, "needle_index": 12}
+{"length": 1024, "depth": 0.3, "sample": 4, "correct": false, "pred": "The SA SA S S S S S S S S", "answer": "two two zero eight nine six", "n_tokens": 999, "needle_index": 11}
+{"length": 1024, "depth": 0.3, "sample": 5, "correct": false, "pred": "\" \" \" \" \" was \" a \" \" \" in", "answer": "seven nine one two eight six", "n_tokens": 1016, "needle_index": 12}
+{"length": 1024, "depth": 0.3, "sample": 6, "correct": false, "pred": "Her Sa Sa S S S S S S S S", "answer": "six one three seven nine two", "n_tokens": 1007, "needle_index": 14}
+{"length": 1024, "depth": 0.3, "sample": 7, "correct": false, "pred": "\" \" \" It was \" a \" \" and to \"", "answer": "four four seven two zero seven", "n_tokens": 989, "needle_index": 11}
+{"length": 1024, "depth": 0.3, "sample": 8, "correct": false, "pred": "\" \" \" Grandma\" \" and \" \" \" \" \"", "answer": "six eight seven seven four six", "n_tokens": 997, "needle_index": 12}
+{"length": 1024, "depth": 0.3, "sample": 9, "correct": false, "pred": "Ca Ca CA C C C C C C C", "answer": "nine three one four nine seven", "n_tokens": 1015, "needle_index": 12}
+{"length": 1024, "depth": 0.3, "sample": 10, "correct": false, "pred": "It Lily Sa and S S S S S S S", "answer": "nine nine four zero one four", "n_tokens": 1008, "needle_index": 12}
+{"length": 1024, "depth": 0.3, "sample": 11, "correct": false, "pred": "It \" \" \" \" was his Grandma a said \" \"", "answer": "nine four six eight seven two", "n_tokens": 1009, "needle_index": 14}
+{"length": 1024, "depth": 0.3, "sample": 12, "correct": false, "pred": "Lily 's 's Sa Sa-C S S S S", "answer": "one six four one zero two", "n_tokens": 1000, "needle_index": 12}
+{"length": 1024, "depth": 0.3, "sample": 13, "correct": false, "pred": "It \" \" \" \" \" was \" \" \" and \"", "answer": "nine three one six zero nine", "n_tokens": 1011, "needle_index": 12}
+{"length": 1024, "depth": 0.3, "sample": 14, "correct": false, "pred": "A A A A 3 year year year old old old girl", "answer": "four four five one nine six", "n_tokens": 1008, "needle_index": 12}
+{"length": 1024, "depth": 0.3, "sample": 15, "correct": false, "pred": "\"Sa Sa SA S S S S S S S", "answer": "six three two seven two two", "n_tokens": 985, "needle_index": 13}
+{"length": 1024, "depth": 0.3, "sample": 16, "correct": false, "pred": "\" \" \" \" \" was with the the tree tree tree", "answer": "three four three five eight five", "n_tokens": 994, "needle_index": 14}
+{"length": 1024, "depth": 0.3, "sample": 17, "correct": false, "pred": "Lily and was the the sun sun was shining shining brightly br", "answer": "two two seven two zero three", "n_tokens": 1013, "needle_index": 12}
+{"length": 1024, "depth": 0.3, "sample": 18, "correct": false, "pred": "\" \" \" \" \" and \" \" to to her her", "answer": "nine two zero one four seven", "n_tokens": 1009, "needle_index": 11}
+{"length": 1024, "depth": 0.3, "sample": 19, "correct": false, "pred": "A A A \" Sa S S S S S S", "answer": "seven eight two four four eight", "n_tokens": 1006, "needle_index": 11}
+{"length": 1024, "depth": 0.5, "sample": 0, "correct": false, "pred": "\" \" \" \" \" \" is \" \" in the \"", "answer": "five eight five four five one", "n_tokens": 994, "needle_index": 20}
+{"length": 1024, "depth": 0.5, "sample": 1, "correct": false, "pred": "A A A \"Sa Sa S S S S S", "answer": "five nine six six three four", "n_tokens": 1005, "needle_index": 20}
+{"length": 1024, "depth": 0.5, "sample": 2, "correct": false, "pred": "\" \" \" \" means \" \" \" \" was \" \"", "answer": "three four nine six nine zero", "n_tokens": 1014, "needle_index": 24}
+{"length": 1024, "depth": 0.5, "sample": 3, "correct": false, "pred": "It \" \" \" \" \" \" \" \" \" \" \"", "answer": "three nine five eight four five", "n_tokens": 984, "needle_index": 21}
+{"length": 1024, "depth": 0.5, "sample": 4, "correct": false, "pred": "\" \" \" \" said he his Mommy said when he will", "answer": "one five eight two four eight", "n_tokens": 1005, "needle_index": 19}
+{"length": 1024, "depth": 0.5, "sample": 5, "correct": false, "pred": "\" \" \" \" \" was \" \" and \" \" \"", "answer": "one six two zero two two", "n_tokens": 1015, "needle_index": 20}
+{"length": 1024, "depth": 0.5, "sample": 6, "correct": false, "pred": "A A A Sa S S S S S S S", "answer": "five two seven five three eight", "n_tokens": 1000, "needle_index": 19}
+{"length": 1024, "depth": 0.5, "sample": 7, "correct": false, "pred": "\" \" \" \" \" was \" \" and \" \" \"", "answer": "six three seven eight four nine", "n_tokens": 1004, "needle_index": 20}
+{"length": 1024, "depth": 0.5, "sample": 8, "correct": false, "pred": "It It = = = = = \n = = = =", "answer": "five eight zero two four one", "n_tokens": 1012, "needle_index": 19}
+{"length": 1024, "depth": 0.5, "sample": 9, "correct": false, "pred": "\" \" \" \" meant she \" \" was \" \" \"", "answer": "nine three four eight five eight", "n_tokens": 1001, "needle_index": 20}
+{"length": 1024, "depth": 0.5, "sample": 10, "correct": false, "pred": "\" \" \" \" The Ca Ca Ca \" \"", "answer": "four three three six seven seven", "n_tokens": 996, "needle_index": 19}
+{"length": 1024, "depth": 0.5, "sample": 11, "correct": false, "pred": "Timmy He was was the the sound sound sound of of the", "answer": "eight nine four eight nine three", "n_tokens": 995, "needle_index": 20}
+{"length": 1024, "depth": 0.5, "sample": 12, "correct": false, "pred": "\" \" \" \" said \" her Mom said \" \" and", "answer": "four two seven one zero six", "n_tokens": 1010, "needle_index": 20}
+{"length": 1024, "depth": 0.5, "sample": 13, "correct": false, "pred": "It \" \" \" \" \" was \" \" \" \" \"", "answer": "one six five two zero seven", "n_tokens": 1012, "needle_index": 21}
+{"length": 1024, "depth": 0.5, "sample": 14, "correct": false, "pred": "\" \" \" \" means \" \" \" is \" a \"", "answer": "three four two two six eight", "n_tokens": 987, "needle_index": 18}
+{"length": 1024, "depth": 0.5, "sample": 15, "correct": false, "pred": "\"I \" \" \" was \" in the \" \" \"", "answer": "two one four seven two three", "n_tokens": 993, "needle_index": 19}
+{"length": 1024, "depth": 0.5, "sample": 16, "correct": false, "pred": "Ca Ca CA CA C C C C C C", "answer": "nine nine eight five three zero", "n_tokens": 1013, "needle_index": 18}
+{"length": 1024, "depth": 0.5, "sample": 17, "correct": false, "pred": "A A A \"Tor Torth T T T T T", "answer": "three one eight seven eight five", "n_tokens": 1003, "needle_index": 20}
+{"length": 1024, "depth": 0.5, "sample": 18, "correct": false, "pred": "\" \" \" \" \" and \" \" \" \" \" \"", "answer": "seven one two eight seven four", "n_tokens": 984, "needle_index": 19}
+{"length": 1024, "depth": 0.5, "sample": 19, "correct": false, "pred": "She She A was was a three 3 year year year old", "answer": "seven three three four five eight", "n_tokens": 982, "needle_index": 19}
+{"length": 1024, "depth": 0.7, "sample": 0, "correct": false, "pred": "\" \" He A A 's \" in in the the", "answer": "five three one two eight one", "n_tokens": 1000, "needle_index": 27}
+{"length": 1024, "depth": 0.7, "sample": 1, "correct": false, "pred": "\" \" \" He was asked a the little girl boy with", "answer": "three eight eight zero nine two", "n_tokens": 1014, "needle_index": 27}
+{"length": 1024, "depth": 0.7, "sample": 2, "correct": false, "pred": "Lily Lily and was the a first girl and three who years", "answer": "five seven three three two one", "n_tokens": 1005, "needle_index": 27}
+{"length": 1024, "depth": 0.7, "sample": 3, "correct": false, "pred": "\" \" \" \" \" \" \" was \" \" \" and", "answer": "four six one three eight six", "n_tokens": 1003, "needle_index": 27}
+{"length": 1024, "depth": 0.7, "sample": 4, "correct": false, "pred": "The S S S S S S S S S S S", "answer": "six eight two zero two eight", "n_tokens": 988, "needle_index": 28}
+{"length": 1024, "depth": 0.7, "sample": 5, "correct": false, "pred": "He He He is is the the the best one one who", "answer": "one three one nine eight two", "n_tokens": 1016, "needle_index": 25}
+{"length": 1024, "depth": 0.7, "sample": 6, "correct": false, "pred": "\"I \" \" \" \" \" \" and \" \" \"", "answer": "one six one three zero zero", "n_tokens": 1014, "needle_index": 29}
+{"length": 1024, "depth": 0.7, "sample": 7, "correct": false, "pred": "\" \" \" \" \" \" and \" \" \" \" \"", "answer": "two four one five zero zero", "n_tokens": 997, "needle_index": 27}
+{"length": 1024, "depth": 0.7, "sample": 8, "correct": false, "pred": "He He A was the the little girl girl three and named", "answer": "seven seven zero five nine one", "n_tokens": 1004, "needle_index": 27}
+{"length": 1024, "depth": 0.7, "sample": 9, "correct": false, "pred": "A \" \" \" \" \" \" \" \" \" \" \"", "answer": "one eight five six zero nine", "n_tokens": 1010, "needle_index": 29}
+{"length": 1024, "depth": 0.7, "sample": 10, "correct": false, "pred": "She \"I The Sa Sa-CA S S S S", "answer": "six eight three eight two five", "n_tokens": 1002, "needle_index": 27}
+{"length": 1024, "depth": 0.7, "sample": 11, "correct": false, "pred": "Lily The The and sun sun is is is a shining bright", "answer": "two five five eight eight eight", "n_tokens": 1002, "needle_index": 30}
+{"length": 1024, "depth": 0.7, "sample": 12, "correct": false, "pred": "He A A A A special secret secret secret room room was", "answer": "nine five five one one seven", "n_tokens": 1012, "needle_index": 29}
+{"length": 1024, "depth": 0.7, "sample": 13, "correct": false, "pred": "Tom 's 's A name \" \" \" \" \" was", "answer": "six four seven eight eight seven", "n_tokens": 994, "needle_index": 30}
+{"length": 1024, "depth": 0.7, "sample": 14, "correct": false, "pred": "It Sa Sa S S S S S S S S", "answer": "two six two one six six", "n_tokens": 1006, "needle_index": 29}
+{"length": 1024, "depth": 0.7, "sample": 15, "correct": false, "pred": "He He A was was a a very very curious curious little", "answer": "five three one four zero eight", "n_tokens": 1015, "needle_index": 31}
+{"length": 1024, "depth": 0.7, "sample": 16, "correct": false, "pred": "\" \" \" A A Frew A A A A S", "answer": "three zero one zero five zero", "n_tokens": 988, "needle_index": 25}
+{"length": 1024, "depth": 0.7, "sample": 17, "correct": false, "pred": "It It 's 's a a \" \" \" and \"", "answer": "eight seven two two two six", "n_tokens": 1008, "needle_index": 30}
+{"length": 1024, "depth": 0.7, "sample": 18, "correct": false, "pred": "\"I \"I The A Ca Cup CAT C C", "answer": "six eight eight three eight one", "n_tokens": 1011, "needle_index": 31}
+{"length": 1024, "depth": 0.7, "sample": 19, "correct": false, "pred": "Tom Tom and the the cat cat was could in the the", "answer": "two nine seven eight six zero", "n_tokens": 1012, "needle_index": 29}
+{"length": 1024, "depth": 0.9, "sample": 0, "correct": false, "pred": "\"I \" \" \" \" was a \" \" \" in", "answer": "two five three eight nine five", "n_tokens": 1004, "needle_index": 38}
+{"length": 1024, "depth": 0.9, "sample": 1, "correct": false, "pred": "\" \" \" \" \" was \" \" and \" \" \"", "answer": "one five seven eight five two", "n_tokens": 1009, "needle_index": 40}
+{"length": 1024, "depth": 0.9, "sample": 2, "correct": false, "pred": "It It It means means it to you have have to a", "answer": "five seven four eight five nine", "n_tokens": 1007, "needle_index": 39}
+{"length": 1024, "depth": 0.9, "sample": 3, "correct": false, "pred": "\"I \" \" Mummy will will be be be the the", "answer": "two nine three eight seven one", "n_tokens": 959, "needle_index": 33}
+{"length": 1024, "depth": 0.9, "sample": 4, "correct": false, "pred": "S S S S S S S S S S S S", "answer": "four six six six one nine", "n_tokens": 1016, "needle_index": 33}
+{"length": 1024, "depth": 0.9, "sample": 5, "correct": false, "pred": "It It 's 's a a \" \" \" and \"", "answer": "eight one three five zero seven", "n_tokens": 969, "needle_index": 38}
+{"length": 1024, "depth": 0.9, "sample": 6, "correct": false, "pred": "\"I Ca Ca CACACACACACACA", "answer": "two one nine eight zero two", "n_tokens": 1001, "needle_index": 35}
+{"length": 1024, "depth": 0.9, "sample": 7, "correct": false, "pred": "It It 's 's a a a special secret secret place", "answer": "nine two one two eight four", "n_tokens": 998, "needle_index": 40}
+{"length": 1024, "depth": 0.9, "sample": 8, "correct": false, "pred": "\"Sa \" \" \" \" \" and \" \" \" \"", "answer": "eight three three seven zero one", "n_tokens": 1013, "needle_index": 40}
+{"length": 1024, "depth": 0.9, "sample": 9, "correct": false, "pred": "\" \" \" \" \" \" and \" \" \" \" \"", "answer": "six five seven eight six six", "n_tokens": 1011, "needle_index": 38}
+{"length": 1024, "depth": 0.9, "sample": 10, "correct": false, "pred": "It A A A number number in the \" \" \" \"", "answer": "two one eight four three nine", "n_tokens": 1012, "needle_index": 38}
+{"length": 1024, "depth": 0.9, "sample": 11, "correct": false, "pred": "It It \" \" \" was \" a \" \" and \"", "answer": "four two six seven zero six", "n_tokens": 1002, "needle_index": 38}
+{"length": 1024, "depth": 0.9, "sample": 12, "correct": false, "pred": "\" \" \" \" The \" man and \" \" \" \"", "answer": "two two two nine five five", "n_tokens": 984, "needle_index": 33}
+{"length": 1024, "depth": 0.9, "sample": 13, "correct": false, "pred": "He He The The Ser Ss was was of in the", "answer": "six five two eight one eight", "n_tokens": 1006, "needle_index": 38}
+{"length": 1024, "depth": 0.9, "sample": 14, "correct": false, "pred": "\" \" \" \" was in a a \" \" \" in", "answer": "four five five zero three zero", "n_tokens": 989, "needle_index": 35}
+{"length": 1024, "depth": 0.9, "sample": 15, "correct": false, "pred": "She She A is is the a brave girl girl and and", "answer": "seven five eight six two six", "n_tokens": 1004, "needle_index": 39}
+{"length": 1024, "depth": 0.9, "sample": 16, "correct": false, "pred": "\" \" \" \" \" \" and \" \" \" \" \"", "answer": "four seven one zero six three", "n_tokens": 1005, "needle_index": 39}
+{"length": 1024, "depth": 0.9, "sample": 17, "correct": false, "pred": "It It \" \" means \" \" \" \" and \" \"", "answer": "nine nine six seven three two", "n_tokens": 997, "needle_index": 33}
+{"length": 1024, "depth": 0.9, "sample": 18, "correct": false, "pred": "The Sa Sa S S S S S S S S", "answer": "nine five five eight six nine", "n_tokens": 1015, "needle_index": 41}
+{"length": 1024, "depth": 0.9, "sample": 19, "correct": false, "pred": "\" \" \" \" said \" \" \" was the girl in", "answer": "seven five zero six eight two", "n_tokens": 1007, "needle_index": 40}
+{"length": 2048, "depth": 0.1, "sample": 0, "correct": false, "pred": "\"I \" \" \" \" was \" in a \" \"", "answer": "seven five eight seven eight eight", "n_tokens": 2039, "needle_index": 8}
+{"length": 2048, "depth": 0.1, "sample": 1, "correct": false, "pred": "\"Sa Sa SA S S S S S S S", "answer": "one six one nine eight six", "n_tokens": 2030, "needle_index": 9}
+{"length": 2048, "depth": 0.1, "sample": 2, "correct": false, "pred": "It It Sa Sa S S S S S S S", "answer": "nine four five two three nine", "n_tokens": 2036, "needle_index": 8}
+{"length": 2048, "depth": 0.1, "sample": 3, "correct": false, "pred": "It It It means means it to you have have a a", "answer": "seven eight four eight two eight", "n_tokens": 2028, "needle_index": 8}
+{"length": 2048, "depth": 0.1, "sample": 4, "correct": false, "pred": "Sa S S S S S S S S S S", "answer": "nine one three seven five zero", "n_tokens": 2024, "needle_index": 9}
+{"length": 2048, "depth": 0.1, "sample": 5, "correct": false, "pred": "The Sa Sa S S S S S S S S", "answer": "nine five seven two nine eight", "n_tokens": 2032, "needle_index": 9}
+{"length": 2048, "depth": 0.1, "sample": 6, "correct": false, "pred": "He He \"I A will not be not be the the", "answer": "eight five five five five two", "n_tokens": 2032, "needle_index": 9}
+{"length": 2048, "depth": 0.1, "sample": 7, "correct": false, "pred": "A S S S S S S S S S S S", "answer": "two zero three six four four", "n_tokens": 2018, "needle_index": 9}
+{"length": 2048, "depth": 0.1, "sample": 8, "correct": false, "pred": "\"I It \" \" was \" when he she asked the", "answer": "three five two five one five", "n_tokens": 2025, "needle_index": 9}
+{"length": 2048, "depth": 0.1, "sample": 9, "correct": false, "pred": "It SA SA S S S S S S S S", "answer": "three zero three one one two", "n_tokens": 2038, "needle_index": 9}
+{"length": 2048, "depth": 0.1, "sample": 10, "correct": false, "pred": "\"I The The I people love say of \" \" \"", "answer": "six four eight four one three", "n_tokens": 2034, "needle_index": 8}
+{"length": 2048, "depth": 0.1, "sample": 11, "correct": false, "pred": "\"I It It 's the 's a time \" \"", "answer": "two five six one two eight", "n_tokens": 2019, "needle_index": 8}
+{"length": 2048, "depth": 0.1, "sample": 12, "correct": false, "pred": "\"Sa Sa SA S S S S S S S", "answer": "seven five five six three one", "n_tokens": 2037, "needle_index": 9}
+{"length": 2048, "depth": 0.1, "sample": 13, "correct": false, "pred": "She She The Mor Morth M M M C C", "answer": "three six six two four seven", "n_tokens": 2039, "needle_index": 9}
+{"length": 2048, "depth": 0.1, "sample": 14, "correct": false, "pred": "It It \"I \" \" was Max a the \" cat", "answer": "four eight five two zero four", "n_tokens": 2032, "needle_index": 8}
+{"length": 2048, "depth": 0.1, "sample": 15, "correct": false, "pred": "\"I \"I \" \" was \" on the a bird tree", "answer": "six nine four four zero four", "n_tokens": 2032, "needle_index": 8}
+{"length": 2048, "depth": 0.1, "sample": 16, "correct": false, "pred": "\" \" \" \" \" was \" \" \" on the a", "answer": "nine four nine five three four", "n_tokens": 2022, "needle_index": 8}
+{"length": 2048, "depth": 0.1, "sample": 17, "correct": false, "pred": "It The The Fregit S S S S S S", "answer": "three one five one one three", "n_tokens": 2030, "needle_index": 8}
+{"length": 2048, "depth": 0.1, "sample": 18, "correct": false, "pred": "A A A \"Sa S S S S S S S", "answer": "two four nine nine eight two", "n_tokens": 1996, "needle_index": 8}
+{"length": 2048, "depth": 0.1, "sample": 19, "correct": false, "pred": "Lily Lily and was was a a three little little girl girl", "answer": "three seven one four five nine", "n_tokens": 2031, "needle_index": 9}
+{"length": 2048, "depth": 0.3, "sample": 0, "correct": false, "pred": "\"I Ca Ca CA CACACACACAC", "answer": "two six seven seven three eight", "n_tokens": 1994, "needle_index": 23}
+{"length": 2048, "depth": 0.3, "sample": 1, "correct": false, "pred": "I I Ca Ca CACACACACACCC", "answer": "three seven one six eight nine", "n_tokens": 2025, "needle_index": 23}
+{"length": 2048, "depth": 0.3, "sample": 2, "correct": false, "pred": "It Sa SA S S S S S S S S", "answer": "seven three six nine zero four", "n_tokens": 2028, "needle_index": 25}
+{"length": 2048, "depth": 0.3, "sample": 3, "correct": false, "pred": "It \"Ca It Sa SA S S S S S", "answer": "three seven five one five eight", "n_tokens": 2037, "needle_index": 22}
+{"length": 2048, "depth": 0.3, "sample": 4, "correct": false, "pred": "\" \" \" \" \" \" and \" \" \" \" \"", "answer": "six eight two zero zero three", "n_tokens": 2038, "needle_index": 26}
+{"length": 2048, "depth": 0.3, "sample": 5, "correct": false, "pred": "A \" It It means means to to the always always be", "answer": "five seven one nine nine six", "n_tokens": 2012, "needle_index": 24}
+{"length": 2048, "depth": 0.3, "sample": 6, "correct": false, "pred": "\" \" \" \" \" \" was \" \" \" \" and", "answer": "one six five two three four", "n_tokens": 2029, "needle_index": 25}
+{"length": 2048, "depth": 0.3, "sample": 7, "correct": false, "pred": "\" \" \" \" was \" to Grandma the said \" \"", "answer": "eight eight one four six eight", "n_tokens": 2028, "needle_index": 25}
+{"length": 2048, "depth": 0.3, "sample": 8, "correct": false, "pred": "It It Sa Sa S S S S S S S", "answer": "two one eight three six five", "n_tokens": 2026, "needle_index": 26}
+{"length": 2048, "depth": 0.3, "sample": 9, "correct": false, "pred": "\"I A A \" \" \" and \" \" \" \"", "answer": "three three six one four seven", "n_tokens": 2028, "needle_index": 24}
+{"length": 2048, "depth": 0.3, "sample": 10, "correct": false, "pred": "He Tom was was always a a very very good good boy", "answer": "seven five three nine four three", "n_tokens": 2036, "needle_index": 23}
+{"length": 2048, "depth": 0.3, "sample": 11, "correct": false, "pred": "A A Sa S S S S S S S S", "answer": "five seven three two five nine", "n_tokens": 2029, "needle_index": 26}
+{"length": 2048, "depth": 0.3, "sample": 12, "correct": false, "pred": "Tom Sa Sa S S S S S S S S", "answer": "six five four four six eight", "n_tokens": 2027, "needle_index": 26}
+{"length": 2048, "depth": 0.3, "sample": 13, "correct": false, "pred": "\"I \" \" \" was asked the the bird bird \"", "answer": "eight two nine five five seven", "n_tokens": 2020, "needle_index": 23}
+{"length": 2048, "depth": 0.3, "sample": 14, "correct": false, "pred": "Ca Ca Ca CACACACACACCCC", "answer": "nine zero two four five five", "n_tokens": 2040, "needle_index": 26}
+{"length": 2048, "depth": 0.3, "sample": 15, "correct": false, "pred": "\" \" \" \" \" and \" \" \" or \" \"", "answer": "five one one eight three nine", "n_tokens": 2022, "needle_index": 23}
+{"length": 2048, "depth": 0.3, "sample": 16, "correct": false, "pred": "Tom A and A A fairy fairy the was who lived in", "answer": "nine six eight seven five eight", "n_tokens": 2031, "needle_index": 26}
+{"length": 2048, "depth": 0.3, "sample": 17, "correct": false, "pred": "\"I \"I A love A cat \" \" \" and \"", "answer": "two five zero three seven zero", "n_tokens": 2017, "needle_index": 26}
+{"length": 2048, "depth": 0.3, "sample": 18, "correct": false, "pred": "A A A A little little bird bird bird that is can", "answer": "seven zero zero one two four", "n_tokens": 2026, "needle_index": 24}
+{"length": 2048, "depth": 0.3, "sample": 19, "correct": false, "pred": "He The Sa Sit S S S S S S S", "answer": "eight four zero eight one zero", "n_tokens": 2028, "needle_index": 25}
+{"length": 2048, "depth": 0.5, "sample": 0, "correct": false, "pred": "\" \" \" \" \" was \" \" or \" \" \"", "answer": "six eight nine five two zero", "n_tokens": 2034, "needle_index": 43}
+{"length": 2048, "depth": 0.5, "sample": 1, "correct": false, "pred": "He He Sa Sa S S S S S S S", "answer": "six three nine three nine five", "n_tokens": 2014, "needle_index": 41}
+{"length": 2048, "depth": 0.5, "sample": 2, "correct": false, "pred": "The Sa Sa S S S S S S S S", "answer": "three six seven four nine two", "n_tokens": 2019, "needle_index": 46}
+{"length": 2048, "depth": 0.5, "sample": 3, "correct": false, "pred": "Lily The and and sun sun was was shining shining brightly br", "answer": "nine one two seven eight seven", "n_tokens": 2038, "needle_index": 44}
+{"length": 2048, "depth": 0.5, "sample": 4, "correct": false, "pred": "\" \" \" The \" boy was A A \" bird \"", "answer": "eight two six nine zero six", "n_tokens": 2019, "needle_index": 42}
+{"length": 2048, "depth": 0.5, "sample": 5, "correct": false, "pred": "SA S S S S S S S S S S", "answer": "six three one nine four six", "n_tokens": 2032, "needle_index": 46}
+{"length": 2048, "depth": 0.5, "sample": 6, "correct": false, "pred": "Sa S S S S S S S S S S", "answer": "five three seven zero three seven", "n_tokens": 2014, "needle_index": 47}
+{"length": 2048, "depth": 0.5, "sample": 7, "correct": false, "pred": "\"Sa Sa SA S S S S S S S", "answer": "nine four four three nine eight", "n_tokens": 2026, "needle_index": 42}
+{"length": 2048, "depth": 0.5, "sample": 8, "correct": false, "pred": "\"I The Sa Sit S S S S S S", "answer": "nine five five six four nine", "n_tokens": 2030, "needle_index": 44}
+{"length": 2048, "depth": 0.5, "sample": 9, "correct": false, "pred": "The The boy boy could could not not make find be the", "answer": "two nine seven nine zero seven", "n_tokens": 2040, "needle_index": 40}
+{"length": 2048, "depth": 0.5, "sample": 10, "correct": false, "pred": "\"Sa Sa S S S S S S S S", "answer": "eight four zero one seven zero", "n_tokens": 2026, "needle_index": 38}
+{"length": 2048, "depth": 0.5, "sample": 11, "correct": false, "pred": "\"I \" \" \" and will \" always be a a", "answer": "one zero five four three eight", "n_tokens": 2008, "needle_index": 43}
+{"length": 2048, "depth": 0.5, "sample": 12, "correct": false, "pred": "SA S S S S S S S S S S", "answer": "nine eight seven zero six four", "n_tokens": 2018, "needle_index": 42}
+{"length": 2048, "depth": 0.5, "sample": 13, "correct": false, "pred": "It \" \" \" \" \" was \" a \" \" \"", "answer": "three three nine nine two zero", "n_tokens": 2028, "needle_index": 44}
+{"length": 2048, "depth": 0.5, "sample": 14, "correct": false, "pred": "Lily The The and other other animals animals in in were the", "answer": "three seven five four eight seven", "n_tokens": 2017, "needle_index": 42}
+{"length": 2048, "depth": 0.5, "sample": 15, "correct": false, "pred": "\" \" \" \" \" was \" \" \" on her to", "answer": "seven one seven one four five", "n_tokens": 2034, "needle_index": 42}
+{"length": 2048, "depth": 0.5, "sample": 16, "correct": false, "pred": "It It 's 's a a \" \" \" and \"", "answer": "one nine six four two nine", "n_tokens": 2024, "needle_index": 44}
+{"length": 2048, "depth": 0.5, "sample": 17, "correct": false, "pred": "It It 's means a the life life life of the", "answer": "nine five four zero nine six", "n_tokens": 2034, "needle_index": 39}
+{"length": 2048, "depth": 0.5, "sample": 18, "correct": false, "pred": "It Sa 's ' ' \" and \" \" \" will", "answer": "two nine five one six seven", "n_tokens": 2030, "needle_index": 42}
+{"length": 2048, "depth": 0.5, "sample": 19, "correct": false, "pred": "It It It \" \" \" Mom was and a \" \"", "answer": "five five eight eight five seven", "n_tokens": 2008, "needle_index": 44}
+{"length": 2048, "depth": 0.7, "sample": 0, "correct": false, "pred": "\" \" \" \" was her when sister the asked \" \"", "answer": "six four three two six seven", "n_tokens": 1993, "needle_index": 55}
+{"length": 2048, "depth": 0.7, "sample": 1, "correct": false, "pred": "SA S S S S S S S S S S", "answer": "five eight one zero two one", "n_tokens": 2002, "needle_index": 61}
+{"length": 2048, "depth": 0.7, "sample": 2, "correct": false, "pred": "\"I It It \" means \" \" \" and \" \"", "answer": "seven seven zero one zero five", "n_tokens": 2035, "needle_index": 63}
+{"length": 2048, "depth": 0.7, "sample": 3, "correct": false, "pred": "\"I Sa Sa S S S S S S S", "answer": "nine eight nine four five four", "n_tokens": 2023, "needle_index": 58}
+{"length": 2048, "depth": 0.7, "sample": 4, "correct": false, "pred": "\"Sa Sa SA S S S S S S S", "answer": "three two zero six two three", "n_tokens": 2023, "needle_index": 61}
+{"length": 2048, "depth": 0.7, "sample": 5, "correct": false, "pred": "She She A was was three a 3 year year old old", "answer": "one four six seven four two", "n_tokens": 2024, "needle_index": 57}
+{"length": 2048, "depth": 0.7, "sample": 6, "correct": false, "pred": "It Sa Sa S S S S S S S S", "answer": "five two nine four four one", "n_tokens": 2011, "needle_index": 60}
+{"length": 2048, "depth": 0.7, "sample": 7, "correct": false, "pred": "The Sa Sa S S S S S S S S", "answer": "four seven three eight zero eight", "n_tokens": 2023, "needle_index": 60}
+{"length": 2048, "depth": 0.7, "sample": 8, "correct": false, "pred": "\"I \"I The Sa Sa-CA S S S", "answer": "nine one eight two seven six", "n_tokens": 2032, "needle_index": 55}
+{"length": 2048, "depth": 0.7, "sample": 9, "correct": false, "pred": "It It 's 's a a special friend gift and that", "answer": "two two one two seven six", "n_tokens": 2028, "needle_index": 55}
+{"length": 2048, "depth": 0.7, "sample": 10, "correct": false, "pred": "\" \" \" \" \" was a a special one friend of", "answer": "six five two four zero nine", "n_tokens": 2009, "needle_index": 53}
+{"length": 2048, "depth": 0.7, "sample": 11, "correct": false, "pred": "\"I The Ba Ba S S S S S S", "answer": "one four seven one nine four", "n_tokens": 1972, "needle_index": 58}
+{"length": 2048, "depth": 0.7, "sample": 12, "correct": false, "pred": "\" \" \" \" \" was \" a \" \" \" and", "answer": "nine seven one eight nine six", "n_tokens": 2023, "needle_index": 59}
+{"length": 2048, "depth": 0.7, "sample": 13, "correct": false, "pred": "The S Sa S S S S S S S S", "answer": "four two nine two eight six", "n_tokens": 2028, "needle_index": 64}
+{"length": 2048, "depth": 0.7, "sample": 14, "correct": false, "pred": "Tom A and was the Sa S-S S S S", "answer": "six zero two nine one nine", "n_tokens": 2040, "needle_index": 57}
+{"length": 2048, "depth": 0.7, "sample": 15, "correct": false, "pred": "\"Ta \" Sa S S S S S S S", "answer": "nine five two five nine four", "n_tokens": 2025, "needle_index": 61}
+{"length": 2048, "depth": 0.7, "sample": 16, "correct": false, "pred": "It Sa Sa S S S S S S S S", "answer": "nine two zero zero zero nine", "n_tokens": 2039, "needle_index": 55}
+{"length": 2048, "depth": 0.7, "sample": 17, "correct": false, "pred": "A A A \"Sa Sa S S S S S", "answer": "eight one nine four seven eight", "n_tokens": 2033, "needle_index": 59}
+{"length": 2048, "depth": 0.7, "sample": 18, "correct": false, "pred": "She ' 's ' Sa Sa S S S S", "answer": "one six eight one eight two", "n_tokens": 2030, "needle_index": 55}
+{"length": 2048, "depth": 0.7, "sample": 19, "correct": false, "pred": "It Sa Sa S S S S S S S S", "answer": "five two eight four nine zero", "n_tokens": 2028, "needle_index": 60}
+{"length": 2048, "depth": 0.9, "sample": 0, "correct": false, "pred": "\"I It It \" means \" \" \" to her when", "answer": "four nine six nine nine six", "n_tokens": 2024, "needle_index": 73}
+{"length": 2048, "depth": 0.9, "sample": 1, "correct": false, "pred": "\"Sa \" Sa S S S S S S S", "answer": "nine four five eight one four", "n_tokens": 2030, "needle_index": 80}
+{"length": 2048, "depth": 0.9, "sample": 2, "correct": false, "pred": "He It \"I A was the the one best way of", "answer": "nine four seven six one zero", "n_tokens": 2032, "needle_index": 78}
+{"length": 2048, "depth": 0.9, "sample": 3, "correct": false, "pred": "The The Sa Ss S S S S S S S", "answer": "eight zero nine four eight five", "n_tokens": 2023, "needle_index": 73}
+{"length": 2048, "depth": 0.9, "sample": 4, "correct": false, "pred": "\"I \" \" It \" was \" and \" \" \"", "answer": "four two one four zero eight", "n_tokens": 2039, "needle_index": 71}
+{"length": 2048, "depth": 0.9, "sample": 5, "correct": false, "pred": "It \" \" \" \" was \" \" \" and \" \"", "answer": "five nine eight four six eight", "n_tokens": 2036, "needle_index": 78}
+{"length": 2048, "depth": 0.9, "sample": 6, "correct": false, "pred": "\"I It The 's sun sun is is a shining bright", "answer": "seven four five one three eight", "n_tokens": 2038, "needle_index": 76}
+{"length": 2048, "depth": 0.9, "sample": 7, "correct": false, "pred": "He He Sa Sa S S S S S S S", "answer": "eight eight zero nine one three", "n_tokens": 2030, "needle_index": 72}
+{"length": 2048, "depth": 0.9, "sample": 8, "correct": false, "pred": "\" \" \" \" \" was Mia \" \" \" and '", "answer": "three one three zero zero three", "n_tokens": 2018, "needle_index": 76}
+{"length": 2048, "depth": 0.9, "sample": 9, "correct": false, "pred": "\"I \" \" \" \" was \" \" \" and \"", "answer": "three seven one seven zero zero", "n_tokens": 2032, "needle_index": 76}
+{"length": 2048, "depth": 0.9, "sample": 10, "correct": false, "pred": "Sa SA S S S S S S S S S", "answer": "one four three four zero three", "n_tokens": 2013, "needle_index": 71}
+{"length": 2048, "depth": 0.9, "sample": 11, "correct": false, "pred": "Tom A and was the little girl girl named named Lucy Lucy", "answer": "three seven eight four three four", "n_tokens": 2016, "needle_index": 71}
+{"length": 2048, "depth": 0.9, "sample": 12, "correct": false, "pred": "A A A and little little girl girl named named Mary Jane", "answer": "four six two nine one eight", "n_tokens": 2017, "needle_index": 76}
+{"length": 2048, "depth": 0.9, "sample": 13, "correct": false, "pred": "He He He was was a a three 3 years year year", "answer": "seven eight seven two five four", "n_tokens": 2020, "needle_index": 76}
+{"length": 2048, "depth": 0.9, "sample": 14, "correct": false, "pred": "The The The cat cat was was always a a very kind", "answer": "seven eight seven zero four five", "n_tokens": 2036, "needle_index": 79}
+{"length": 2048, "depth": 0.9, "sample": 15, "correct": false, "pred": "\"I \"I \" \" \" \" \" \" and \" \"", "answer": "three zero seven one two three", "n_tokens": 2027, "needle_index": 68}
+{"length": 2048, "depth": 0.9, "sample": 16, "correct": false, "pred": "Sa SA S S S S S S S S S", "answer": "eight nine five five one nine", "n_tokens": 2026, "needle_index": 82}
+{"length": 2048, "depth": 0.9, "sample": 17, "correct": false, "pred": "He Tom and was the the most most Tom loves and of", "answer": "seven four six nine two zero", "n_tokens": 2024, "needle_index": 71}
+{"length": 2048, "depth": 0.9, "sample": 18, "correct": false, "pred": "He He He was was a a 3 3 years year year", "answer": "three six zero two five eight", "n_tokens": 2027, "needle_index": 78}
+{"length": 2048, "depth": 0.9, "sample": 19, "correct": false, "pred": "\"I \" \" Mom A 's 's mom name 's", "answer": "seven five one three one one", "n_tokens": 2032, "needle_index": 74}

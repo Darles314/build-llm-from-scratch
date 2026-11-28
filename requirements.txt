@@ -1,0 +1,13 @@
+# RTX 5060 Ti 16GB (Blackwell, sm_120): PyTorch built for CUDA 12.8
+# Install on the training box with:
+#   python -m pip install torch --index-url https://download.pytorch.org/whl/cu128
+# (sm_120 kernels are only present in cu128+ builds; cu126/cu121 wheels do NOT ship sm_120)
+torch>=2.7
+numpy
+PyYAML
+datasets
+tokenizers
+matplotlib
+pytest
+gradio
+psutil
