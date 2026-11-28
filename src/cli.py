@@ -396,16 +396,28 @@ def cmd_eval(a) -> int:
         print("\n=== BẢNG 4b — NIAH ===", flush=True)
         bpe = BPE.load(_P(a.data_dir) / "bpe.json")
         pool = sentence_pool(bpe, a.data_dir, n_tokens=a.niah_pool_tokens)
-        rows = niah_eval(model, bpe, pool, lengths=tuple(a.niah_lengths),
-                         depths=tuple(a.niah_depths), n_per_cell=a.niah_per_cell,
-                         max_new=a.niah_max_new, device=dev)
-        summ = niah_summary(rows)
-        for line in check_niah_targets(summ):
-            print("  " + line, flush=True)
-        tag = tag
-        save_table(rows, out / f"bang4_niah_{tag}.md")
-        save_table(summ, out / f"bang4_niah_{tag}_summary.md")
+        rows: list[dict] = []
+        if a.needle_ckpt and a.niah_skip_base:
+            print("  [bỏ qua hàng baseline — đã đo ở bước trước, --niah-skip-base]", flush=True)
+        else:
+            rows = niah_eval(model, bpe, pool, lengths=tuple(a.niah_lengths),
+                             depths=tuple(a.niah_depths), n_per_cell=a.niah_per_cell,
+                             max_new=a.niah_max_new, device=dev)
+            summ = niah_summary(rows)
+            for line in check_niah_targets(summ):
+                print("  " + line, flush=True)
+            save_table(rows, out / f"bang4_niah_{tag}.md")
+            save_table(summ, out / f"bang4_niah_{tag}_summary.md")
         if a.needle_ckpt:
+            import gc
+
+            # NAPII 300 probe giữ lại rất nhiều tensor trung gian; nếu không giải phóng model
+            # đầu trước khi model thứ hai sống dậy thì tiến trình bị OOM-killer (exit 137) —
+            # đúng như lần chạy 17:12 ngày 28/11 khi `strata-host` chiếm 25 GB RAM.
+            del model
+            gc.collect()
+            if torch.cuda.is_available():
+                torch.cuda.empty_cache()
             print(f"\n  --- cùng bộ probe với model sau needle-FT: {a.needle_ckpt} ---", flush=True)
             nm, _, _ = _load_eval_model(a.needle_ckpt, dev, a.dtype)
             rows2 = niah_eval(nm, bpe, pool, lengths=tuple(a.niah_lengths),
@@ -631,6 +643,9 @@ def main(argv: list[str] | None = None) -> int:
                    help="≥13 token cho đáp án 6 chữ số; 8 là lỗi từng làm NIAH báo 0% oan")
     e.add_argument("--niah-pool-tokens", type=int, default=400_000)
     e.add_argument("--needle-ckpt", default=None, help="chạy lại NIAH với model sau needle-FT để so")
+    e.add_argument("--niah-skip-base", action="store_true",
+                   help="chỉ đo model ở --needle-ckpt (hàng baseline đã đo ở bước khác); "
+                        "tiết kiệm ~1 lần 300 probe và tránh OOM khi RAM ít")
 
     # ---- job 5: needle-FT ---------------------------------------------------
     n = sub.add_parser("needle", help="job 5: Needle-FT (mất mát chỉ trên token câu trả lời)")

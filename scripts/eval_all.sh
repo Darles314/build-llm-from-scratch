@@ -45,7 +45,7 @@ if [ -f "$LONG" ]; then
   run --ckpt "$LONG" --what profile ppl quant niah --lengths 512 1024 2048 --batches 1 8 --gqa --quant-niah-per-cell 5
   if [ -f "$NEEDLE" ]; then
     echo "=== [4/7] model SAU needle-FT: NIAH (so với hàng không FT ở [3/7]) + PPL kiểm tra quên dữ liệu ==="
-    run --ckpt "$LONG" --needle-ckpt "$NEEDLE" --what niah
+    run --ckpt "$LONG" --needle-ckpt "$NEEDLE" --what niah --niah-skip-base
     run --ckpt "$NEEDLE" --what ppl --ppl-lengths 512 1024 2048
   else
     echo "[eval_all] CHƯA có $NEEDLE — chạy job 5 (HUONG_DAN_CHAY §6.5) rồi chạy lại bước [4/7]"
