@@ -110,6 +110,13 @@ scripts/                 run_job.sh (watchdog) · eval_all.sh · status.sh
 - **`results/`** trong repo chứa chính xác các bảng `.md`/`.jsonl` + `cases.md` + log train của 5 job
   mà báo cáo trích dẫn — người chấm đối chiếu từng con số mà không cần GPU (4 MB, commit sẵn).
 
+## 7.5. Báo cáo khoa học
+
+`report/bao_cao_ieee.tex` — bản nộp theo **IEEE conference (6--8 trang)**, tiếng Việt.
+Biên dịch: `latexmk -xelatex report/bao_cao_ieee.tex`, hoặc mở Overleaf → chọn
+template *IEEE Conference* → dán file → **Compiler: XeLaTeX** (bắt buộc, vì tiếng Việt có dấu).
+Mọi con số trong báo cáo trích từ `results/`; chạy `make report-tables` để dựng lại.
+
 ## 8. Limitations (phải đọc trước khi diễn giải số)
 
 1. **INT8/FP8 là fake-quant** (làm tròn rồi giải lượng hóa, GEMM vẫn fp16) ⇒ ΔPPL/ΔVRAM là số thật,
