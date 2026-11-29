@@ -125,28 +125,25 @@ th thể chính trong báo cáo. Khác biệt: chúng tôi đo thêm biến th�
 thưởng của tính thưa.
 
 \textbf{Ngữ cảnh dài.} Nội suy vị trí~\cite{chen2023pi} thu nhỏ chỉ số vị trí
-thay vì ngoại suy; YaRN~\cite{peng2023yarn} kết hợp NTK. Hiệu ứng "lở giữa"
-(U-shaped) của \cite{liu2023lost} là động lực cho bộ probe NIAH 300 điểm
-theo giao thức Kamradt~\cite{kamradt2023needle}.
+thay vì ngoại suy; YaRN~\cite{peng2023yarn} kết hợp NTK. Hiệu ứng hình chữ U
+của \cite{liu2023lost} là động lực cho bộ probe NIAH theo
+\cite{kamradt2023needle}.
 
-\textbf{Lượng hóa.} Chúng tôi áp dụng lượng hóa đối xứng dạng
-\emph{quantize--dequantize} (KDQ)~\cite{jacob2018quant} cho trọng số và kích
-hoạt, tương tự SmoothQuant~\cite{xiao2022smoothquant} ở chỗ dùng thang đo hiệu
-chuẩn tĩnh; tài liệu~\cite{gholami2021survey} tóm tắt phân loại động/tĩnh.
-Về phía suy luận, chi phí bộ nhớ của KV cache ở ngữ cảnh dài là động lực của
-KVQuant~\cite{hooper2024kvquant}; mục~\ref{sec:kvtab} đo đúng chi phí đó ở quy
+\textbf{Lượng hóa.} Chúng tôi dùng lượng hóa đối xứng
+\emph{quantize--dequantize}~\cite{jacob2018quant} với thang đo hiệu chuẩn tĩnh
+kiểu SmoothQuant~\cite{xiao2022smoothquant}; phân loại động/tĩnh theo
+\cite{gholami2021survey}. Chi phí bộ nhớ KV cache ở ngữ cảnh dài là động lực
+của KVQuant~\cite{hooper2024kvquant}; mục~\ref{sec:kvtab} đo chi phí đó ở quy
 mô nhỏ.
 
 % ---------------------------------------------------------------------------
 \section{Kiến trúc và phương pháp}
 \subsection{Byte-Pair Encoding byte-level}
-Bộ từ vựng 8192 ký tự con được học từ \emph{TinyStories}~\cite{eldan2023tiny}
-bằng thuật toán BPE tự viết trên byte (mảng con $k$ tham số, 8.120 vòng ghép),
-mã hóa/giải mã đảo ngược đúng từng byte. Khác biệt với tokenizer của
-\texttt{tokenizers} chỉ dùng để đối chiếu: mọi thao tác cắt/ghép đều do mã của
-chúng tôi thực hiện. Điểm yếu ghi nhận trước: dữ liệu huấn luyện bộ từ vựng
-\emph{chỉ} là TinyStories, nên PPL trên WikiText-2~\cite{merity2016wikitext}
-chỉ có ý nghĩa so sánh tương đối (xem mục~\ref{sec:lim}).
+Bộ từ vựng 8192 ký tự con được học từ TinyStories~\cite{eldan2023tiny} bằng
+BPE tự viết trên byte; mã hóa/giải mã đảo ngược đúng từng byte
+(\texttt{tokenizers} chỉ dùng để đối chiếu). Điểm yếu ghi nhận trước: bộ từ
+vựng chỉ học trên TinyStories nên PPL WikiText-2~\cite{merity2016wikitext}
+chỉ so sánh được tương đối (mục~\ref{sec:lim}).
 
 \subsection{Mô hình decoder-only}
 12 lớp, $d_{\text{model}}=512$, 8 đầu attention, 4 đầu KV (GQA),
@@ -322,7 +319,7 @@ $L$ & $B$ & cache & TTFT (ms) & TPOT (ms) & token/s & KV (MiB) & VRAM (MiB) \\
 \centering
 \begin{tikzpicture}
 \begin{axis}[
-  width=\columnwidth, height=5.2cm,
+  width=\columnwidth, height=4.3cm,
   xtick={512,1024,2048},
   xlabel={Độ dài ngữ cảnh $L$ (token)},
   ylabel={TPOT (ms/token, $B=8$)},
@@ -354,13 +351,11 @@ MoE4 dense-init& top-2, $\alpha{=}0{,}01$ & 112,76M & 63,22M & 1,724 & \textbf{3
 MoE4 random-init& chuyên gia ngẫu nhiên & 112,76M & 63,22M & 1,724 & 3,19 & 26.790 & 3.415 \\
 MoE4 aux=0      & bỏ cân bằng tải   & 112,76M & 63,22M & 1,724 & 3,05 & 26.440 & 3.413 \\
 MoE4 dense-mode & bật cả 4 chuyên gia & 112,76M & 112,76M & 3,172 & 3,05 & 23.560 & 4.055 \\
-\midrule
-\multicolumn{8}{@{}l@{}}{Entropy cổng / phân tải (trần $\ln 4=1{,}386$):} \\
-\quad dense-init & \multicolumn{7}{l}{1,3169 --- [.50 .51 .49 .51]} \\
-\quad random-init& \multicolumn{7}{l}{1,2084 --- [.50 .49 .50 .50]} \\
-\quad aux=0      & \multicolumn{7}{l}{\textbf{1,0525} --- [.35 .51 \textbf{.65} .49]} \\
-\quad dense-mode & \multicolumn{7}{l}{1,3490 --- [.25 .25 .25 .25]} \\
 \bottomrule
+\multicolumn{8}{@{}p{8.5cm}@{}}{\footnotesize Entropy cổng / phân tải (trần
+$\ln 4{=}1{,}386$): dense-init 1,3169 --- [.50 .51 .49 .51]; random-init 1,2084
+--- [.50 .49 .50 .50]; aux=0 \textbf{1,0525} --- [.35 .51 \textbf{.65} .49];
+dense-mode 1,3490 --- [.25 .25 .25 .25].}
 \end{tabular}
 \end{table}
 
@@ -434,7 +429,7 @@ mỗi mẫu là một mã số ngẫu nhiên mới.
 \centering
 \begin{tikzpicture}
 \begin{axis}[
-  width=\columnwidth, height=5.2cm,
+  width=\columnwidth, height=4.3cm,
   xlabel={Bước tinh chỉnh (mẫu needle)},
   ylabel={$\overline{\text{digit\_ce}}$ (trung vị cửa sổ 300)},
   ymode=log, xmin=0, xmax=15000, ymin=1e-4, ymax=10,
@@ -502,7 +497,7 @@ INT8/FP8 thật (mục~\ref{sec:lim}).
 
 \subsection{Phân tích lỗi (bảng 6)}
 \begin{table}[htbp]
-\centering\caption{Năm ca đại diện, rút từ 14 ca tự động
+\centering\caption{Bốn ca đại diện (gộp theo nguyên nhân), rút từ 14 ca tự động
 (\texttt{make cases}); nhãn do heuristic đo được, không do người viết gán.}
 \label{tab:casestab}
 \scriptsize
@@ -514,18 +509,17 @@ INT8/FP8 thật (mục~\ref{sec:lim}).
     zero one four} $\to$ \emph{"A A S S S S S S S S S S"} & chưa học hành vi
     truy xuất \\
 2 & dense 2048, chưa FT & 501 token $\to$ \emph{four eight nine zero seven
-    eight} $\to$ \emph{"The magic word is that the magic word is a magic"} &
-    chưa học hành vi truy xuất \\
-3 & dense 2048, chưa FT & 499 token $\to$ \emph{five four two eight six eight}
-    $\to$ \emph{"It means you can get hurt or lost or hurt." Lily} & lạc sang
-    sinh văn bản thay vì trích \\
-4 & needle-FT trộn      & 494 token $\to$ \emph{two three four zero one four}
+    eight} $\to$ \emph{"The magic word is that the magic word is a magic"};
+    499 token $\to$ \emph{five four two eight six eight} $\to$ \emph{"It means
+    you can get hurt or lost or hurt." Lily} & lạc sang sinh văn bản thay vì
+    trích (cả 300 probe đều hỏng kiểu này) \\
+3 & needle-FT trộn      & 494 token $\to$ \emph{two three four zero one four}
     $\to$ \emph{two three four zero one four. four. four zero one} (đúng, rồi
     lặp) & lặp vô hạn sau đáp án \\
-5 & needle-FT thuần     & 501 token $\to$ \emph{four eight nine zero seven
+4 & needle-FT thuần     & 501 token $\to$ \emph{four eight nine zero seven
     eight} $\to$ \emph{\dots eight. eight. eight zero} (đúng, rồi lặp) & lặp vô
     hạn sau đáp án \\
-6 & tokenizer          & \emph{'123456'} $\to$ 7 token;
+5 & tokenizer          & \emph{'123456'} $\to$ 7 token;
     \emph{'https://example.com/a\_1'} $\to$ 15 token & BPE 8k cắt chữ số/URL \\
 \bottomrule
 \end{tabularx}
