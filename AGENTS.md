@@ -41,6 +41,8 @@ kernel → thử `cu129`. Dừng lại hỏi người dùng nếu bất kỳ bư
   nghiệm, §5 gate G1–G4, §6 fallback.
 - `HE_THONG_DE_XUAT_M1.md` — bản nộp giảng viên (giữ đúng phạm vi đã cam kết: 3 kỹ thuật).
 - `configs/` — `base512.yaml` / `moe4.yaml` / `longctx2048.yaml` (hợp đồng thông số thật).
+- `HAN_SONG_BAO_CAO.md` — **bản rút gọn để nối tiếp trên máy khác**: mọi số liệu đã đo, 6 bảng,
+  8 hạn chế, trạng thái báo cáo. Đọc file này nếu nhiệm vụ là **viết/hoàn thiện báo cáo**.
 
 ## Quy trình làm việc (bắt buộc)
 

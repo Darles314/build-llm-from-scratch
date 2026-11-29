@@ -112,6 +112,9 @@ scripts/                 run_job.sh (watchdog) · eval_all.sh · status.sh
 
 ## 7.5. Báo cáo khoa học
 
+> `HAN_SONG_BAO_CAO.md` (thư mục gốc) rút gọn toàn bộ phương pháp + số liệu + hạn chế
+> để một session AI trên máy khác đọc là giúp viết báo cáo được ngay.
+
 `report/bao_cao_ieee.tex` — bản nộp theo **IEEE conference (6--8 trang)**, tiếng Việt.
 Biên dịch: `latexmk -xelatex report/bao_cao_ieee.tex`, hoặc mở Overleaf → chọn
 template *IEEE Conference* → dán file → **Compiler: XeLaTeX** (bắt buộc, vì tiếng Việt có dấu).
