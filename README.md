@@ -50,12 +50,15 @@ watchdog tự khởi động lại + canh phòng VRAM/RAM + heartbeat 60 s.
 |---|---|---|
 | **1. Core sanity** | `grep 'xong: steps' out/*/run.log` | params/PPL/VRAM peak in từ log train |
 | **2. KV profiling** | `python -m src.cli eval --ckpt out/longctx-linear/best.pt --what profile --lengths 512 1024 2048 --batches 1 8 --gqa` | `out/eval/longctx-linear/bang2_kv.md` |
-| **3. Dense vs MoE** | `make ablate-moe` (3 biến thể, mỗi cái tự resume) | `out/moe4-{rand,aux0,densemode}/` + `eval --what ppl` từng checkpoint |
+| **3. Dense vs MoE** | `make ablate-moe` rồi `make report-tables` | `results/bang3_moe_ablation.md` (4 biến thể, đủ cột params/active/compute/entropy/load) |
 | **4. Long-context** | `python -m src.cli eval --ckpt out/longctx-linear/best.pt --what ppl niah --needle-ckpt out/needle/latest.pt` + `--rope-scaling linear --rope-factor 4` trên `out/base512/best.pt` | `out/eval/*/bang4_*.md` |
-| **5. Quantization** | `make eval-all` (đã bật `--quant-niah-per-cell 5` → đo cả NIAH sau lượng hóa + WikiText-2) | `out/eval/*/bang5_quant.md` |
-| **6. Error analysis** | `make cases` (nhãn do heuristic đo được, 13 ca) | `out/cases.md` |
+| **5. Quantization** | `make eval-all` (ΔPPL WikiText-2 + NIAH sau lượng hóa) + `python tools/quant_niah_needle.py` | `out/eval/*/bang5_quant.md`, `results/bang5_quant_niah_needle.md` |
+| **6. Error analysis** | `make cases` (nhãn do heuristic đo được, 14 ca) | `out/cases.md` |
 
-Hoặc tất cả bằng một lệnh: `./scripts/eval_all.sh` (7 bước, có cả ablation needle thuần).
+Hoặc tất cả bằng một lệnh: `./scripts/eval_all.sh` (8 bước, có cả ablation needle thuần và
+đo NIAH sau lượng hóa trên model needle).
+`make report-tables` dựng `results/bang3_moe_ablation.md` + `bang4_longctx.md` **trực tiếp từ
+log** — báo cáo không chép số bằng tay.
 
 ## 4. Kết quả chính (số thật, ngày 27–28/11)
 

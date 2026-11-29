@@ -56,3 +56,6 @@ cases:               ## bảng 6 — error analysis có nhãn (CPU, đọc log N
 
 demo:                ## demo Gradio: sinh văn bản + NIAH + nút KV cache + panel quant
 	$(CLI) demo --ckpt $(DEMO_CKPT)
+
+report-tables:       ## dựng results/bang3_moe_ablation.md + bang4_longctx.md từ log (không chép tay)
+	$(PY) tools/make_report_tables.py
