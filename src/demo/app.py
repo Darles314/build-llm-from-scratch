@@ -98,7 +98,7 @@ class DemoEngine:
         return make_probe(self.pool(), random.Random(f"{seed}|{length}|{depth}"),
                           int(length), float(depth), block, self.bpe)
 
-    def ask_probe(self, probe: dict, mode: str = "none", max_new: int = 8) -> tuple[bool, str, dict]:
+    def ask_probe(self, probe: dict, mode: str = "none", max_new: int = 24) -> tuple[bool, str, dict]:
         model, rep = self.get(mode)
         idx = torch.tensor([probe["input_ids"]], dtype=torch.long, device=self.device)
         with PeakVRAM(self.device) as peak:
